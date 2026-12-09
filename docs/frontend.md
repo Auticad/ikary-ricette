@@ -4,7 +4,7 @@ React 19 + TypeScript (strict) + Vite, routing con react-router. Chiama solo le 
 backend, mai MySQL. La pagina Dispensa riproduce la pagina storica `backend/fetch-ikary`: stessi testi,
 stesso flusso, stessi colori. Dalla fase 3 ci sono anche login (`auth/`), chatbot (`ChatPage`),
 gestione utenti (`UsersPage`) e filtro per tipo di piatto nel catalogo: i dettagli d'uso sono in
-[GUIDA-COMPLETA.html](../GUIDA-COMPLETA.html).
+[guida.html](guida.html).
 
 ## Struttura
 

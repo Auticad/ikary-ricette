@@ -6,6 +6,8 @@ sulle ricette e sugli ingredienti del catalogo.**
 Spring Boot 4 · Spring Security 7 · Spring AI 2 con OpenAI · React 19 + TypeScript · MySQL 9 con failover su un
 database di riserva · tutto avviabile con un solo comando Docker.
 
+**Sito del progetto:** [auticad.github.io/ikary-ricette](https://auticad.github.io/ikary-ricette/) · **Guida completa:** [auticad.github.io/ikary-ricette/guida.html](https://auticad.github.io/ikary-ricette/guida.html)
+
 ![Java 21](https://img.shields.io/badge/Java-21-b07219)
 ![Spring Boot 4.1](https://img.shields.io/badge/Spring%20Boot-4.1-6db33f)
 ![Spring AI 2.0](https://img.shields.io/badge/Spring%20AI-2.0-6db33f)
@@ -263,7 +265,6 @@ indici in [docs/er-database.md](docs/er-database.md).
 ikary-ricette/
 ├── docker-compose.yml          MySQL 9 + backend + frontend; password obbligatorie dal file .env
 ├── .env.example                modello pubblico del .env: solo segnaposto
-├── GUIDA-COMPLETA.html         guida d'uso estesa (apribile nel browser)
 ├── CREDITI-FOTO.md             autore, licenza e fonte di ogni foto
 ├── LICENSE                     MIT (codice); le foto mantengono le proprie licenze
 ├── scripts/
@@ -271,7 +272,7 @@ ikary-ricette/
 │   ├── test-chatbot.ps1        collaudo del chatbot: 10 domande in tema e 10 fuori tema
 │   ├── scarica-foto-ricette.ps1  scarica le foto da Wikimedia Commons
 │   └── foto-ricette.json       elenco delle foto e degli URL
-├── docs/                       architettura, schema MVC, ER, API, Docker, frontend, screenshot
+├── docs/                       sito GitHub Pages (index.html, guida.html) + documentazione tecnica e screenshot
 ├── backend/                    Spring Boot (Maven wrapper incluso)
 │   ├── Dockerfile              build multi-stage: Maven → JRE 21
 │   ├── fetch-ikary/            client HTML storico (non più funzionante: le API richiedono il login)
@@ -437,7 +438,7 @@ Il chatbot è facoltativo. Per attivarlo con una spesa massima di circa 2 € al
 
 Al raggiungimento del limite OpenAI risponde 429 (`api_key_spend_limit_exceeded`) e l'app mostra
 "Budget del chatbot esaurito". Stima: circa 0,001 $ a messaggio con GPT-6 Luna, cioè circa 2.000 messaggi
-con 2 $. Procedura completa nella [guida](GUIDA-COMPLETA.html#chiave) e nella
+con 2 $. Procedura completa nella [guida](https://auticad.github.io/ikary-ricette/guida.html#chiave) e nella
 [documentazione OpenAI](https://help.openai.com/en/articles/9186755-managing-projects-in-the-api-platform).
 
 ---
@@ -507,7 +508,8 @@ Tutte le variabili stanno nel `.env` (modello: [`.env.example`](.env.example)).
 
 | Documento | Contenuto |
 |---|---|
-| [GUIDA-COMPLETA.html](GUIDA-COMPLETA.html) | guida d'uso completa: avvio, pagine, chiave OpenAI, chatbot, problemi comuni (scaricala e aprila nel browser) |
+| [Sito del progetto](https://auticad.github.io/ikary-ricette/) | pagina di presentazione su GitHub Pages (sorgente: `docs/index.html`) |
+| [Guida completa](https://auticad.github.io/ikary-ricette/guida.html) | avvio, pagine, chiave OpenAI, chatbot, sicurezza, problemi comuni (sorgente: `docs/guida.html`) |
 | [docs/architettura.md](docs/architettura.md) | componenti e flussi di lettura e scrittura con failover |
 | [docs/schema-mvc.md](docs/schema-mvc.md) | strati MVC dal frontend al database |
 | [docs/er-database.md](docs/er-database.md) | schema ER con vincoli e query di esempio |
@@ -532,4 +534,5 @@ Tutte le variabili stanno nel `.env` (modello: [`.env.example`](.env.example)).
 **Auticad**: Data & BI Analyst con background in retail management, sviluppo Java, Python e AI.
 
 - Portfolio e CV: [auticad.github.io/cv_cammise](https://auticad.github.io/cv_cammise/)
+- LinkedIn: [linkedin.com/in/pietrocammise](https://www.linkedin.com/in/pietrocammise)
 - GitHub: [github.com/Auticad](https://github.com/Auticad)

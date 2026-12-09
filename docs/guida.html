@@ -347,13 +347,16 @@ almeno 9 risposte in tema su 10 e 10 rifiuti su 10. Costa pochi centesimi di dol
 ├── .env.example                modello pubblico del .env: solo segnaposto
 ├── .gitignore                  esclude .env, build, file locali
 ├── CREDITI-FOTO.md             autore e licenza di ogni foto
-├── GUIDA-COMPLETA.html         questa guida
 ├── scripts/
 │   ├── genera-env.ps1             crea il .env sul PC con password casuali
 │   ├── test-chatbot.ps1           collaudo <span class="n">10</span> + <span class="n">10</span> domande
 │   ├── scarica-foto-ricette.ps1   riscarica le foto da Wikimedia Commons
 │   └── foto-ricette.json          elenco foto e URL
-├── docs/                       documentazione tecnica (architettura, ER, API, Docker, frontend) e screenshot
+├── docs/                       sito GitHub Pages e documentazione tecnica
+│   ├── index.html                 pagina vetrina (https://auticad.github.io/ikary-ricette/)
+│   ├── guida.html                 questa guida
+│   ├── images/                    screenshot
+│   └── *.md                       architettura, ER, API, Docker, frontend
 ├── backend/src/main/java/com/ikary/multidb/
 │   ├── chat/                   ChatService, ChatGuard, RecipeChatTools, SpringAiRecipeAssistant, ChatUsageLimiter
 │   ├── config/                 SecurityConfig, CorsConfig, DataSource primario e riserva, RequiredSecret

@@ -9,7 +9,7 @@ Ricettario full-stack con login, catalogo di 57 ricette con foto e chatbot "Cosa
 - **MySQL 9**, tutto in Docker.
 
 La guida completa per avvio, uso, chiave OpenAI con tetto di spesa e collaudo è
-[GUIDA-COMPLETA.html](../GUIDA-COMPLETA.html), nella radice del progetto.
+[guida.html](guida.html), pubblicata anche su GitHub Pages: https://auticad.github.io/ikary-ricette/guida.html
 
 ## Avvio in 4 passi
 
@@ -38,7 +38,6 @@ La guida completa per avvio, uso, chiave OpenAI con tetto di spesa e collaudo è
 ikary-ricette/
 ├── docker-compose.yml      mysql_9 + backend + frontend
 ├── .env.example            modello del file .env (chiave OpenAI, password, limiti del chatbot)
-├── GUIDA-COMPLETA.html     guida d'uso completa
 ├── CREDITI-FOTO.md         autore e licenza delle foto (Wikimedia Commons)
 ├── scripts/                download delle foto e collaudo del chatbot
 ├── docs/                   questa documentazione
