@@ -1,0 +1,2921 @@
+[
+  {
+    "name": "Spaghetti al pomodoro",
+    "image": "spaghetti-al-pomodoro.jpg",
+    "cuisine": "Italian",
+    "course": "PRIMO",
+    "difficulty": "EASY",
+    "servings": 2,
+    "prepTimeMinutes": 10,
+    "cookTimeMinutes": 15,
+    "caloriesPerServing": 520,
+    "rating": 4.5,
+    "ingredients": [
+      {
+        "name": "spaghetti",
+        "quantity": "200 g"
+      },
+      {
+        "name": "pomodori pelati",
+        "quantity": "400 g"
+      },
+      {
+        "name": "aglio",
+        "quantity": "1 spicchio"
+      },
+      {
+        "name": "olio extravergine",
+        "quantity": "2 cucchiai"
+      },
+      {
+        "name": "sale",
+        "quantity": "q.b."
+      }
+    ],
+    "steps": [
+      "Scalda l'olio in padella e fai dorare l'aglio.",
+      "Aggiungi i pomodori pelati, sala e cuoci 15 minuti.",
+      "Cuoci gli spaghetti in acqua salata e scolali al dente.",
+      "Salta la pasta nel sugo e servi."
+    ]
+  },
+  {
+    "name": "Spaghetti alla carbonara",
+    "image": "spaghetti-alla-carbonara.jpg",
+    "cuisine": "Italian",
+    "course": "PRIMO",
+    "difficulty": "MEDIUM",
+    "servings": 2,
+    "prepTimeMinutes": 10,
+    "cookTimeMinutes": 12,
+    "caloriesPerServing": 680,
+    "rating": 4.8,
+    "ingredients": [
+      {
+        "name": "spaghetti",
+        "quantity": "200 g"
+      },
+      {
+        "name": "uova",
+        "quantity": "3 tuorli"
+      },
+      {
+        "name": "guanciale",
+        "quantity": "100 g"
+      },
+      {
+        "name": "pecorino",
+        "quantity": "50 g"
+      },
+      {
+        "name": "pepe nero",
+        "quantity": "q.b."
+      }
+    ],
+    "steps": [
+      "Taglia il guanciale a listarelle e rosolalo senza olio.",
+      "Sbatti i tuorli con il pecorino e abbondante pepe.",
+      "Cuoci gli spaghetti e scolali tenendo un po' di acqua di cottura.",
+      "Fuori dal fuoco unisci pasta, guanciale e crema di uova, mescolando velocemente."
+    ]
+  },
+  {
+    "name": "Risotto alla parmigiana",
+    "image": "risotto-alla-parmigiana.jpg",
+    "cuisine": "Italian",
+    "course": "PRIMO",
+    "difficulty": "MEDIUM",
+    "servings": 2,
+    "prepTimeMinutes": 10,
+    "cookTimeMinutes": 20,
+    "caloriesPerServing": 560,
+    "rating": 4.3,
+    "ingredients": [
+      {
+        "name": "riso",
+        "quantity": "160 g"
+      },
+      {
+        "name": "parmigiano",
+        "quantity": "50 g"
+      },
+      {
+        "name": "burro",
+        "quantity": "30 g"
+      },
+      {
+        "name": "cipolla",
+        "quantity": "1/2"
+      },
+      {
+        "name": "brodo vegetale",
+        "quantity": "1 l"
+      }
+    ],
+    "steps": [
+      "Trita la cipolla e falla appassire nel burro.",
+      "Tosta il riso per 2 minuti.",
+      "Aggiungi il brodo caldo un mestolo alla volta per circa 18 minuti.",
+      "Manteca fuori dal fuoco con burro e parmigiano."
+    ]
+  },
+  {
+    "name": "Pancake",
+    "image": "pancake.jpg",
+    "cuisine": "Italian",
+    "course": "DESSERT",
+    "difficulty": "EASY",
+    "servings": 4,
+    "prepTimeMinutes": 10,
+    "cookTimeMinutes": 15,
+    "caloriesPerServing": 320,
+    "rating": 4.6,
+    "ingredients": [
+      {
+        "name": "farina",
+        "quantity": "200 g"
+      },
+      {
+        "name": "latte",
+        "quantity": "250 ml"
+      },
+      {
+        "name": "uova",
+        "quantity": "2"
+      },
+      {
+        "name": "burro",
+        "quantity": "30 g"
+      },
+      {
+        "name": "zucchero",
+        "quantity": "2 cucchiai"
+      },
+      {
+        "name": "lievito",
+        "quantity": "1 cucchiaino"
+      }
+    ],
+    "steps": [
+      "Mescola farina, zucchero e lievito.",
+      "Aggiungi uova, latte e burro fuso fino a ottenere una pastella liscia.",
+      "Cuoci un mestolo di pastella in padella calda, 2 minuti per lato."
+    ]
+  },
+  {
+    "name": "Pizza margherita",
+    "image": "pizza-margherita.jpg",
+    "cuisine": "Italian",
+    "course": "LIEVITATO",
+    "difficulty": "HARD",
+    "servings": 2,
+    "prepTimeMinutes": 120,
+    "cookTimeMinutes": 10,
+    "caloriesPerServing": 850,
+    "rating": 4.7,
+    "ingredients": [
+      {
+        "name": "farina",
+        "quantity": "300 g"
+      },
+      {
+        "name": "lievito",
+        "quantity": "5 g"
+      },
+      {
+        "name": "pomodori pelati",
+        "quantity": "200 g"
+      },
+      {
+        "name": "mozzarella",
+        "quantity": "200 g"
+      },
+      {
+        "name": "olio extravergine",
+        "quantity": "2 cucchiai"
+      },
+      {
+        "name": "sale",
+        "quantity": "q.b."
+      },
+      {
+        "name": "basilico",
+        "quantity": "qualche foglia"
+      }
+    ],
+    "steps": [
+      "Impasta farina, acqua, lievito e sale; lascia lievitare 2 ore.",
+      "Stendi l'impasto e condisci con pomodoro, olio e sale.",
+      "Cuoci in forno a 250 °C per 8 minuti.",
+      "Aggiungi mozzarella e cuoci altri 2 minuti; completa con il basilico."
+    ]
+  },
+  {
+    "name": "Aglio, olio e peperoncino",
+    "image": "aglio-olio-e-peperoncino.jpg",
+    "cuisine": "Italian",
+    "course": "PRIMO",
+    "difficulty": "EASY",
+    "servings": 2,
+    "prepTimeMinutes": 5,
+    "cookTimeMinutes": 12,
+    "caloriesPerServing": 480,
+    "rating": 4.4,
+    "ingredients": [
+      {
+        "name": "spaghetti",
+        "quantity": "200 g"
+      },
+      {
+        "name": "aglio",
+        "quantity": "2 spicchi"
+      },
+      {
+        "name": "olio extravergine",
+        "quantity": "4 cucchiai"
+      },
+      {
+        "name": "peperoncino",
+        "quantity": "1"
+      },
+      {
+        "name": "prezzemolo",
+        "quantity": "1 ciuffo"
+      },
+      {
+        "name": "sale",
+        "quantity": "q.b."
+      }
+    ],
+    "steps": [
+      "Cuoci gli spaghetti in abbondante acqua salata.",
+      "Intanto fai soffriggere piano l'aglio a fettine e il peperoncino nell'olio, senza bruciarli.",
+      "Scola la pasta al dente tenendo un mestolo di acqua di cottura.",
+      "Salta gli spaghetti nel condimento con un po' di acqua di cottura e completa con il prezzemolo tritato."
+    ]
+  },
+  {
+    "name": "Frittata di zucchine",
+    "image": "frittata-di-zucchine.jpg",
+    "cuisine": "Italian",
+    "course": "SECONDO",
+    "difficulty": "EASY",
+    "servings": 2,
+    "prepTimeMinutes": 10,
+    "cookTimeMinutes": 12,
+    "caloriesPerServing": 340,
+    "rating": 4.2,
+    "ingredients": [
+      {
+        "name": "uova",
+        "quantity": "4"
+      },
+      {
+        "name": "zucchine",
+        "quantity": "2"
+      },
+      {
+        "name": "parmigiano",
+        "quantity": "30 g"
+      },
+      {
+        "name": "olio extravergine",
+        "quantity": "1 cucchiaio"
+      },
+      {
+        "name": "sale",
+        "quantity": "q.b."
+      },
+      {
+        "name": "pepe nero",
+        "quantity": "q.b."
+      }
+    ],
+    "steps": [
+      "Taglia le zucchine a rondelle e rosolale nell'olio per 6-7 minuti.",
+      "Sbatti le uova con il parmigiano, sale e pepe.",
+      "Versa le uova sulle zucchine e cuoci a fuoco dolce con il coperchio per 5 minuti.",
+      "Gira la frittata con l'aiuto di un piatto e cuoci altri 2 minuti."
+    ]
+  },
+  {
+    "name": "Lasagne alla bolognese",
+    "image": "lasagne-alla-bolognese.jpg",
+    "cuisine": "Italian",
+    "course": "PRIMO",
+    "difficulty": "HARD",
+    "servings": 4,
+    "prepTimeMinutes": 40,
+    "cookTimeMinutes": 60,
+    "caloriesPerServing": 620,
+    "rating": 4.7,
+    "ingredients": [
+      {
+        "name": "sfoglie per lasagne",
+        "quantity": "250 g"
+      },
+      {
+        "name": "carne macinata",
+        "quantity": "300 g"
+      },
+      {
+        "name": "pomodori pelati",
+        "quantity": "400 g"
+      },
+      {
+        "name": "cipolla",
+        "quantity": "1"
+      },
+      {
+        "name": "parmigiano",
+        "quantity": "60 g"
+      },
+      {
+        "name": "burro",
+        "quantity": "40 g"
+      },
+      {
+        "name": "farina",
+        "quantity": "40 g"
+      },
+      {
+        "name": "latte",
+        "quantity": "500 ml"
+      },
+      {
+        "name": "sale",
+        "quantity": "q.b."
+      }
+    ],
+    "steps": [
+      "Soffriggi la cipolla tritata, aggiungi la carne macinata e rosolala.",
+      "Unisci i pomodori pelati, sala e cuoci il ragù per 30 minuti.",
+      "Prepara la besciamella: sciogli il burro, aggiungi la farina e poi il latte caldo mescolando finché si addensa.",
+      "Alterna in una teglia strati di sfoglie, ragù, besciamella e parmigiano.",
+      "Cuoci in forno a 180 °C per 30 minuti e lascia riposare 10 minuti prima di servire."
+    ]
+  },
+  {
+    "name": "Tiramisù",
+    "image": "tiramisu.jpg",
+    "cuisine": "Italian",
+    "course": "DESSERT",
+    "difficulty": "MEDIUM",
+    "servings": 4,
+    "prepTimeMinutes": 30,
+    "cookTimeMinutes": 0,
+    "caloriesPerServing": 450,
+    "rating": 4.9,
+    "ingredients": [
+      {
+        "name": "savoiardi",
+        "quantity": "200 g"
+      },
+      {
+        "name": "mascarpone",
+        "quantity": "250 g"
+      },
+      {
+        "name": "uova",
+        "quantity": "3"
+      },
+      {
+        "name": "zucchero",
+        "quantity": "80 g"
+      },
+      {
+        "name": "caffè",
+        "quantity": "200 ml"
+      },
+      {
+        "name": "cacao amaro",
+        "quantity": "2 cucchiai"
+      }
+    ],
+    "steps": [
+      "Prepara il caffè e lascialo raffreddare.",
+      "Monta i tuorli con lo zucchero fino a ottenere una crema chiara.",
+      "Incorpora il mascarpone e poi gli albumi montati a neve.",
+      "Inzuppa rapidamente i savoiardi nel caffè e disponili in una teglia.",
+      "Alterna strati di savoiardi e crema, spolvera di cacao e fai riposare in frigorifero almeno 4 ore."
+    ]
+  },
+  {
+    "name": "Spaghetti alle vongole",
+    "image": "spaghetti-alle-vongole.jpg",
+    "cuisine": "Italian",
+    "course": "PRIMO",
+    "difficulty": "MEDIUM",
+    "servings": 2,
+    "prepTimeMinutes": 20,
+    "cookTimeMinutes": 15,
+    "caloriesPerServing": 520,
+    "rating": 4.7,
+    "ingredients": [
+      {
+        "name": "spaghetti",
+        "quantity": "200 g"
+      },
+      {
+        "name": "vongole",
+        "quantity": "500 g"
+      },
+      {
+        "name": "aglio",
+        "quantity": "1 spicchio"
+      },
+      {
+        "name": "olio extravergine",
+        "quantity": "3 cucchiai"
+      },
+      {
+        "name": "vino bianco",
+        "quantity": "50 ml"
+      },
+      {
+        "name": "prezzemolo",
+        "quantity": "1 ciuffo"
+      },
+      {
+        "name": "peperoncino",
+        "quantity": "1"
+      },
+      {
+        "name": "sale",
+        "quantity": "q.b."
+      }
+    ],
+    "steps": [
+      "Lascia le vongole in acqua fredda salata per almeno 2 ore, poi sciacquale bene.",
+      "In una padella ampia scalda l'olio con l'aglio e il peperoncino, aggiungi le vongole e sfuma con il vino.",
+      "Copri e cuoci 3-4 minuti finché si aprono; elimina quelle rimaste chiuse.",
+      "Cuoci gli spaghetti in acqua salata e scolali molto al dente.",
+      "Termina la cottura degli spaghetti in padella con il fondo delle vongole e completa con prezzemolo tritato."
+    ]
+  },
+  {
+    "name": "Penne all'arrabbiata",
+    "image": "penne-all-arrabbiata.jpg",
+    "cuisine": "Italian",
+    "course": "PRIMO",
+    "difficulty": "EASY",
+    "servings": 2,
+    "prepTimeMinutes": 5,
+    "cookTimeMinutes": 20,
+    "caloriesPerServing": 490,
+    "rating": 4.4,
+    "ingredients": [
+      {
+        "name": "penne",
+        "quantity": "200 g"
+      },
+      {
+        "name": "pomodori pelati",
+        "quantity": "400 g"
+      },
+      {
+        "name": "aglio",
+        "quantity": "2 spicchi"
+      },
+      {
+        "name": "peperoncino",
+        "quantity": "2"
+      },
+      {
+        "name": "olio extravergine",
+        "quantity": "3 cucchiai"
+      },
+      {
+        "name": "prezzemolo",
+        "quantity": "1 ciuffo"
+      },
+      {
+        "name": "sale",
+        "quantity": "q.b."
+      }
+    ],
+    "steps": [
+      "Soffriggi aglio e peperoncino nell'olio per un minuto, senza farli scurire.",
+      "Aggiungi i pomodori pelati schiacciati, sala e cuoci 15 minuti.",
+      "Cuoci le penne in acqua salata e scolale al dente.",
+      "Salta la pasta nel sugo e completa con il prezzemolo tritato."
+    ]
+  },
+  {
+    "name": "Bucatini all'amatriciana",
+    "image": "bucatini-all-amatriciana.jpg",
+    "cuisine": "Italian",
+    "course": "PRIMO",
+    "difficulty": "MEDIUM",
+    "servings": 2,
+    "prepTimeMinutes": 10,
+    "cookTimeMinutes": 25,
+    "caloriesPerServing": 650,
+    "rating": 4.7,
+    "ingredients": [
+      {
+        "name": "bucatini",
+        "quantity": "200 g"
+      },
+      {
+        "name": "guanciale",
+        "quantity": "100 g"
+      },
+      {
+        "name": "pomodori pelati",
+        "quantity": "300 g"
+      },
+      {
+        "name": "pecorino",
+        "quantity": "40 g"
+      },
+      {
+        "name": "vino bianco",
+        "quantity": "30 ml"
+      },
+      {
+        "name": "peperoncino",
+        "quantity": "1"
+      },
+      {
+        "name": "sale",
+        "quantity": "q.b."
+      }
+    ],
+    "steps": [
+      "Taglia il guanciale a listarelle e rosolalo in padella senza olio finché diventa croccante.",
+      "Sfuma con il vino bianco, togli metà del guanciale e tienilo da parte.",
+      "Aggiungi pomodori e peperoncino e cuoci il sugo 15 minuti.",
+      "Cuoci i bucatini al dente, uniscili al sugo con il guanciale tenuto da parte e completa con il pecorino."
+    ]
+  },
+  {
+    "name": "Cacio e pepe",
+    "image": "cacio-e-pepe.jpg",
+    "cuisine": "Italian",
+    "course": "PRIMO",
+    "difficulty": "MEDIUM",
+    "servings": 2,
+    "prepTimeMinutes": 5,
+    "cookTimeMinutes": 12,
+    "caloriesPerServing": 560,
+    "rating": 4.6,
+    "ingredients": [
+      {
+        "name": "spaghetti",
+        "quantity": "200 g"
+      },
+      {
+        "name": "pecorino",
+        "quantity": "80 g"
+      },
+      {
+        "name": "pepe nero",
+        "quantity": "1 cucchiaino"
+      },
+      {
+        "name": "sale",
+        "quantity": "q.b."
+      }
+    ],
+    "steps": [
+      "Tosta il pepe macinato grosso in una padella asciutta per un minuto.",
+      "Cuoci la pasta in poca acqua poco salata.",
+      "Lavora il pecorino grattugiato con un mestolo di acqua di cottura tiepida fino a ottenere una crema.",
+      "Fuori dal fuoco unisci pasta, pepe e crema di pecorino, mescolando velocemente; aggiungi acqua se serve."
+    ]
+  },
+  {
+    "name": "Pasta alla gricia",
+    "image": "pasta-alla-gricia.jpg",
+    "cuisine": "Italian",
+    "course": "PRIMO",
+    "difficulty": "MEDIUM",
+    "servings": 2,
+    "prepTimeMinutes": 10,
+    "cookTimeMinutes": 15,
+    "caloriesPerServing": 610,
+    "rating": 4.5,
+    "ingredients": [
+      {
+        "name": "rigatoni",
+        "quantity": "200 g"
+      },
+      {
+        "name": "guanciale",
+        "quantity": "100 g"
+      },
+      {
+        "name": "pecorino",
+        "quantity": "50 g"
+      },
+      {
+        "name": "pepe nero",
+        "quantity": "q.b."
+      },
+      {
+        "name": "sale",
+        "quantity": "q.b."
+      }
+    ],
+    "steps": [
+      "Rosola il guanciale a listarelle in padella senza olio, a fuoco medio.",
+      "Cuoci i rigatoni in acqua salata e scolali al dente tenendo un po' di acqua di cottura.",
+      "Salta la pasta con il guanciale e un mestolo di acqua di cottura.",
+      "Fuori dal fuoco aggiungi pecorino e pepe e mescola fino a ottenere una crema."
+    ]
+  },
+  {
+    "name": "Trofie al pesto genovese",
+    "image": "trofie-al-pesto.jpg",
+    "cuisine": "Italian",
+    "course": "PRIMO",
+    "difficulty": "EASY",
+    "servings": 2,
+    "prepTimeMinutes": 15,
+    "cookTimeMinutes": 12,
+    "caloriesPerServing": 590,
+    "rating": 4.6,
+    "ingredients": [
+      {
+        "name": "trofie",
+        "quantity": "200 g"
+      },
+      {
+        "name": "basilico",
+        "quantity": "50 g"
+      },
+      {
+        "name": "parmigiano",
+        "quantity": "30 g"
+      },
+      {
+        "name": "pecorino",
+        "quantity": "15 g"
+      },
+      {
+        "name": "pinoli",
+        "quantity": "15 g"
+      },
+      {
+        "name": "aglio",
+        "quantity": "1 spicchio"
+      },
+      {
+        "name": "olio extravergine",
+        "quantity": "80 ml"
+      },
+      {
+        "name": "sale",
+        "quantity": "q.b."
+      }
+    ],
+    "steps": [
+      "Pesta nel mortaio (o frulla a impulsi) aglio, pinoli e un pizzico di sale.",
+      "Aggiungi il basilico e lavoralo fino a ottenere una crema.",
+      "Unisci parmigiano e pecorino, poi l'olio a filo.",
+      "Cuoci le trofie, scolale e condiscile con il pesto allungato con un cucchiaio di acqua di cottura."
+    ]
+  },
+  {
+    "name": "Orecchiette alle cime di rapa",
+    "image": "orecchiette-cime-di-rapa.jpg",
+    "cuisine": "Italian",
+    "course": "PRIMO",
+    "difficulty": "MEDIUM",
+    "servings": 2,
+    "prepTimeMinutes": 15,
+    "cookTimeMinutes": 15,
+    "caloriesPerServing": 480,
+    "rating": 4.5,
+    "ingredients": [
+      {
+        "name": "orecchiette",
+        "quantity": "200 g"
+      },
+      {
+        "name": "cime di rapa",
+        "quantity": "500 g"
+      },
+      {
+        "name": "aglio",
+        "quantity": "1 spicchio"
+      },
+      {
+        "name": "acciughe",
+        "quantity": "2 filetti"
+      },
+      {
+        "name": "peperoncino",
+        "quantity": "1"
+      },
+      {
+        "name": "olio extravergine",
+        "quantity": "3 cucchiai"
+      },
+      {
+        "name": "sale",
+        "quantity": "q.b."
+      }
+    ],
+    "steps": [
+      "Pulisci le cime di rapa tenendo le cime e le foglie più tenere.",
+      "Cuoci cime di rapa e orecchiette nella stessa acqua salata, per il tempo di cottura della pasta.",
+      "Intanto in padella scalda l'olio con aglio, peperoncino e acciughe finché si sciolgono.",
+      "Scola pasta e verdure e saltale nel condimento."
+    ]
+  },
+  {
+    "name": "Pasta alla Norma",
+    "image": "pasta-alla-norma.jpg",
+    "cuisine": "Italian",
+    "course": "PRIMO",
+    "difficulty": "MEDIUM",
+    "servings": 2,
+    "prepTimeMinutes": 15,
+    "cookTimeMinutes": 30,
+    "caloriesPerServing": 580,
+    "rating": 4.6,
+    "ingredients": [
+      {
+        "name": "rigatoni",
+        "quantity": "200 g"
+      },
+      {
+        "name": "melanzane",
+        "quantity": "1"
+      },
+      {
+        "name": "pomodori pelati",
+        "quantity": "400 g"
+      },
+      {
+        "name": "ricotta salata",
+        "quantity": "50 g"
+      },
+      {
+        "name": "aglio",
+        "quantity": "1 spicchio"
+      },
+      {
+        "name": "basilico",
+        "quantity": "qualche foglia"
+      },
+      {
+        "name": "olio extravergine",
+        "quantity": "2 cucchiai"
+      },
+      {
+        "name": "olio di semi",
+        "quantity": "per friggere"
+      },
+      {
+        "name": "sale",
+        "quantity": "q.b."
+      }
+    ],
+    "steps": [
+      "Taglia la melanzana a cubetti o fette e friggila nell'olio di semi; scolala su carta assorbente.",
+      "Soffriggi l'aglio nell'olio extravergine, aggiungi i pomodori, sala e cuoci 15 minuti con il basilico.",
+      "Cuoci la pasta al dente e condiscila con il sugo e metà delle melanzane.",
+      "Servi con le melanzane rimaste e abbondante ricotta salata grattugiata."
+    ]
+  },
+  {
+    "name": "Pasta e fagioli",
+    "image": "pasta-e-fagioli.jpg",
+    "cuisine": "Italian",
+    "course": "PRIMO",
+    "difficulty": "EASY",
+    "servings": 4,
+    "prepTimeMinutes": 15,
+    "cookTimeMinutes": 40,
+    "caloriesPerServing": 450,
+    "rating": 4.4,
+    "ingredients": [
+      {
+        "name": "ditalini",
+        "quantity": "200 g"
+      },
+      {
+        "name": "fagioli cannellini",
+        "quantity": "500 g"
+      },
+      {
+        "name": "pomodori pelati",
+        "quantity": "200 g"
+      },
+      {
+        "name": "cipolla",
+        "quantity": "1"
+      },
+      {
+        "name": "carota",
+        "quantity": "1"
+      },
+      {
+        "name": "sedano",
+        "quantity": "1 costa"
+      },
+      {
+        "name": "rosmarino",
+        "quantity": "1 rametto"
+      },
+      {
+        "name": "olio extravergine",
+        "quantity": "3 cucchiai"
+      },
+      {
+        "name": "sale",
+        "quantity": "q.b."
+      },
+      {
+        "name": "pepe nero",
+        "quantity": "q.b."
+      }
+    ],
+    "steps": [
+      "Trita cipolla, carota e sedano e falli appassire nell'olio con il rosmarino.",
+      "Aggiungi pomodori e fagioli lessati, copri d'acqua e cuoci 20 minuti.",
+      "Frulla metà dei fagioli per rendere la minestra cremosa.",
+      "Cuoci i ditalini direttamente nella minestra, aggiungendo acqua calda se serve; completa con pepe e un filo d'olio."
+    ]
+  },
+  {
+    "name": "Gnocchi al pomodoro",
+    "image": "gnocchi-al-pomodoro.jpg",
+    "cuisine": "Italian",
+    "course": "PRIMO",
+    "difficulty": "MEDIUM",
+    "servings": 4,
+    "prepTimeMinutes": 40,
+    "cookTimeMinutes": 25,
+    "caloriesPerServing": 420,
+    "rating": 4.5,
+    "ingredients": [
+      {
+        "name": "patate",
+        "quantity": "1 kg"
+      },
+      {
+        "name": "farina",
+        "quantity": "300 g"
+      },
+      {
+        "name": "uova",
+        "quantity": "1"
+      },
+      {
+        "name": "pomodori pelati",
+        "quantity": "400 g"
+      },
+      {
+        "name": "basilico",
+        "quantity": "qualche foglia"
+      },
+      {
+        "name": "parmigiano",
+        "quantity": "40 g"
+      },
+      {
+        "name": "olio extravergine",
+        "quantity": "2 cucchiai"
+      },
+      {
+        "name": "sale",
+        "quantity": "q.b."
+      }
+    ],
+    "steps": [
+      "Lessa le patate con la buccia per 30-40 minuti, sbucciale e schiacciale ancora calde.",
+      "Impasta le patate con farina, uovo e un pizzico di sale senza lavorare troppo.",
+      "Forma dei cilindri, tagliali a tocchetti e passali sui rebbi di una forchetta.",
+      "Prepara un sugo con olio, pomodori e basilico, cotto 15 minuti.",
+      "Cuoci gli gnocchi in acqua salata, scolali appena vengono a galla e condiscili con sugo e parmigiano."
+    ]
+  },
+  {
+    "name": "Risotto alla milanese",
+    "image": "risotto-alla-milanese.jpg",
+    "cuisine": "Italian",
+    "course": "PRIMO",
+    "difficulty": "MEDIUM",
+    "servings": 2,
+    "prepTimeMinutes": 10,
+    "cookTimeMinutes": 20,
+    "caloriesPerServing": 590,
+    "rating": 4.7,
+    "ingredients": [
+      {
+        "name": "riso",
+        "quantity": "160 g"
+      },
+      {
+        "name": "zafferano",
+        "quantity": "1 bustina"
+      },
+      {
+        "name": "cipolla",
+        "quantity": "1/2"
+      },
+      {
+        "name": "burro",
+        "quantity": "40 g"
+      },
+      {
+        "name": "parmigiano",
+        "quantity": "40 g"
+      },
+      {
+        "name": "vino bianco",
+        "quantity": "50 ml"
+      },
+      {
+        "name": "brodo di carne",
+        "quantity": "1 l"
+      }
+    ],
+    "steps": [
+      "Trita la cipolla e falla appassire in metà del burro.",
+      "Tosta il riso per 2 minuti e sfuma con il vino bianco.",
+      "Cuoci aggiungendo il brodo caldo un mestolo alla volta; a metà cottura unisci lo zafferano sciolto in poco brodo.",
+      "Dopo circa 18 minuti manteca fuori dal fuoco con il burro rimasto e il parmigiano."
+    ]
+  },
+  {
+    "name": "Risotto ai funghi porcini",
+    "image": "risotto-ai-funghi.jpg",
+    "cuisine": "Italian",
+    "course": "PRIMO",
+    "difficulty": "MEDIUM",
+    "servings": 2,
+    "prepTimeMinutes": 15,
+    "cookTimeMinutes": 20,
+    "caloriesPerServing": 540,
+    "rating": 4.6,
+    "ingredients": [
+      {
+        "name": "riso",
+        "quantity": "160 g"
+      },
+      {
+        "name": "funghi porcini",
+        "quantity": "200 g"
+      },
+      {
+        "name": "cipolla",
+        "quantity": "1/2"
+      },
+      {
+        "name": "aglio",
+        "quantity": "1 spicchio"
+      },
+      {
+        "name": "burro",
+        "quantity": "30 g"
+      },
+      {
+        "name": "parmigiano",
+        "quantity": "40 g"
+      },
+      {
+        "name": "vino bianco",
+        "quantity": "50 ml"
+      },
+      {
+        "name": "brodo vegetale",
+        "quantity": "1 l"
+      },
+      {
+        "name": "prezzemolo",
+        "quantity": "1 ciuffo"
+      },
+      {
+        "name": "olio extravergine",
+        "quantity": "1 cucchiaio"
+      }
+    ],
+    "steps": [
+      "Pulisci i porcini e tagliali a pezzetti; saltali in padella con olio e aglio per 5 minuti.",
+      "In una casseruola fai appassire la cipolla tritata in metà del burro e tosta il riso.",
+      "Sfuma con il vino, poi cuoci aggiungendo il brodo caldo poco alla volta.",
+      "A metà cottura unisci i funghi; alla fine manteca con burro, parmigiano e prezzemolo."
+    ]
+  },
+  {
+    "name": "Minestrone di verdure",
+    "image": "minestrone.jpg",
+    "cuisine": "Italian",
+    "course": "PRIMO",
+    "difficulty": "EASY",
+    "servings": 4,
+    "prepTimeMinutes": 25,
+    "cookTimeMinutes": 45,
+    "caloriesPerServing": 260,
+    "rating": 4.2,
+    "ingredients": [
+      {
+        "name": "patate",
+        "quantity": "2"
+      },
+      {
+        "name": "carota",
+        "quantity": "2"
+      },
+      {
+        "name": "zucchine",
+        "quantity": "2"
+      },
+      {
+        "name": "sedano",
+        "quantity": "1 costa"
+      },
+      {
+        "name": "cipolla",
+        "quantity": "1"
+      },
+      {
+        "name": "fagioli cannellini",
+        "quantity": "250 g"
+      },
+      {
+        "name": "pomodori pelati",
+        "quantity": "200 g"
+      },
+      {
+        "name": "piselli",
+        "quantity": "100 g"
+      },
+      {
+        "name": "olio extravergine",
+        "quantity": "3 cucchiai"
+      },
+      {
+        "name": "parmigiano",
+        "quantity": "30 g"
+      },
+      {
+        "name": "sale",
+        "quantity": "q.b."
+      }
+    ],
+    "steps": [
+      "Taglia tutte le verdure a cubetti piccoli e regolari.",
+      "Fai appassire la cipolla nell'olio, poi aggiungi le altre verdure e i pomodori.",
+      "Copri con acqua calda, sala e cuoci a fuoco basso per 35 minuti.",
+      "Aggiungi fagioli e piselli negli ultimi 10 minuti; servi con parmigiano e un filo d'olio."
+    ]
+  },
+  {
+    "name": "Pappa al pomodoro",
+    "image": "pappa-al-pomodoro.png",
+    "cuisine": "Italian",
+    "course": "PRIMO",
+    "difficulty": "EASY",
+    "servings": 4,
+    "prepTimeMinutes": 10,
+    "cookTimeMinutes": 30,
+    "caloriesPerServing": 310,
+    "rating": 4.3,
+    "ingredients": [
+      {
+        "name": "pane",
+        "quantity": "300 g"
+      },
+      {
+        "name": "pomodori pelati",
+        "quantity": "800 g"
+      },
+      {
+        "name": "aglio",
+        "quantity": "2 spicchi"
+      },
+      {
+        "name": "basilico",
+        "quantity": "1 mazzetto"
+      },
+      {
+        "name": "brodo vegetale",
+        "quantity": "500 ml"
+      },
+      {
+        "name": "olio extravergine",
+        "quantity": "4 cucchiai"
+      },
+      {
+        "name": "sale",
+        "quantity": "q.b."
+      },
+      {
+        "name": "pepe nero",
+        "quantity": "q.b."
+      }
+    ],
+    "steps": [
+      "Soffriggi l'aglio nell'olio e aggiungi i pomodori schiacciati; cuoci 10 minuti.",
+      "Unisci il pane raffermo a pezzi e il brodo caldo.",
+      "Cuoci 20 minuti mescolando spesso finché il pane si disfa.",
+      "Spegni, aggiungi il basilico spezzettato e lascia riposare; servi tiepida con olio a crudo."
+    ]
+  },
+  {
+    "name": "Spaghetti alla puttanesca",
+    "image": "spaghetti-alla-puttanesca.jpg",
+    "cuisine": "Italian",
+    "course": "PRIMO",
+    "difficulty": "EASY",
+    "servings": 2,
+    "prepTimeMinutes": 10,
+    "cookTimeMinutes": 15,
+    "caloriesPerServing": 540,
+    "rating": 4.5,
+    "ingredients": [
+      {
+        "name": "spaghetti",
+        "quantity": "200 g"
+      },
+      {
+        "name": "pomodori pelati",
+        "quantity": "400 g"
+      },
+      {
+        "name": "olive nere",
+        "quantity": "50 g"
+      },
+      {
+        "name": "capperi",
+        "quantity": "1 cucchiaio"
+      },
+      {
+        "name": "acciughe",
+        "quantity": "3 filetti"
+      },
+      {
+        "name": "aglio",
+        "quantity": "1 spicchio"
+      },
+      {
+        "name": "peperoncino",
+        "quantity": "1"
+      },
+      {
+        "name": "prezzemolo",
+        "quantity": "1 ciuffo"
+      },
+      {
+        "name": "olio extravergine",
+        "quantity": "3 cucchiai"
+      }
+    ],
+    "steps": [
+      "Scalda l'olio con aglio, peperoncino e acciughe finché le acciughe si sciolgono.",
+      "Aggiungi pomodori, olive e capperi dissalati; cuoci 10 minuti.",
+      "Cuoci gli spaghetti in acqua poco salata (olive e capperi sono già sapidi).",
+      "Salta la pasta nel sugo e completa con il prezzemolo."
+    ]
+  },
+  {
+    "name": "Tagliatelle al ragù",
+    "image": "tagliatelle-al-ragu.jpg",
+    "cuisine": "Italian",
+    "course": "PRIMO",
+    "difficulty": "HARD",
+    "servings": 4,
+    "prepTimeMinutes": 30,
+    "cookTimeMinutes": 150,
+    "caloriesPerServing": 640,
+    "rating": 4.8,
+    "ingredients": [
+      {
+        "name": "tagliatelle",
+        "quantity": "320 g"
+      },
+      {
+        "name": "carne macinata",
+        "quantity": "300 g"
+      },
+      {
+        "name": "pancetta",
+        "quantity": "100 g"
+      },
+      {
+        "name": "cipolla",
+        "quantity": "1"
+      },
+      {
+        "name": "carota",
+        "quantity": "1"
+      },
+      {
+        "name": "sedano",
+        "quantity": "1 costa"
+      },
+      {
+        "name": "passata di pomodoro",
+        "quantity": "200 ml"
+      },
+      {
+        "name": "vino bianco",
+        "quantity": "100 ml"
+      },
+      {
+        "name": "latte",
+        "quantity": "100 ml"
+      },
+      {
+        "name": "burro",
+        "quantity": "20 g"
+      },
+      {
+        "name": "parmigiano",
+        "quantity": "40 g"
+      },
+      {
+        "name": "sale",
+        "quantity": "q.b."
+      },
+      {
+        "name": "pepe nero",
+        "quantity": "q.b."
+      }
+    ],
+    "steps": [
+      "Trita finemente cipolla, carota e sedano e falli appassire con il burro e la pancetta tritata.",
+      "Aggiungi la carne e rosolala bene, poi sfuma con il vino bianco.",
+      "Unisci la passata, sala, copri e cuoci a fuoco minimo per 2 ore, aggiungendo il latte poco alla volta.",
+      "Cuoci le tagliatelle, condiscile con il ragù e servi con il parmigiano."
+    ]
+  },
+  {
+    "name": "Pollo alla cacciatora",
+    "image": "pollo-alla-cacciatora.jpg",
+    "cuisine": "Italian",
+    "course": "SECONDO",
+    "difficulty": "MEDIUM",
+    "servings": 4,
+    "prepTimeMinutes": 20,
+    "cookTimeMinutes": 60,
+    "caloriesPerServing": 430,
+    "rating": 4.5,
+    "ingredients": [
+      {
+        "name": "pollo",
+        "quantity": "1,2 kg a pezzi"
+      },
+      {
+        "name": "pomodori pelati",
+        "quantity": "400 g"
+      },
+      {
+        "name": "cipolla",
+        "quantity": "1"
+      },
+      {
+        "name": "aglio",
+        "quantity": "1 spicchio"
+      },
+      {
+        "name": "carota",
+        "quantity": "1"
+      },
+      {
+        "name": "sedano",
+        "quantity": "1 costa"
+      },
+      {
+        "name": "vino rosso",
+        "quantity": "150 ml"
+      },
+      {
+        "name": "olive nere",
+        "quantity": "50 g"
+      },
+      {
+        "name": "rosmarino",
+        "quantity": "1 rametto"
+      },
+      {
+        "name": "olio extravergine",
+        "quantity": "3 cucchiai"
+      },
+      {
+        "name": "sale",
+        "quantity": "q.b."
+      },
+      {
+        "name": "pepe nero",
+        "quantity": "q.b."
+      }
+    ],
+    "steps": [
+      "Rosola i pezzi di pollo nell'olio finché sono dorati su tutti i lati; tienili da parte.",
+      "Nella stessa pentola fai appassire cipolla, carota, sedano e aglio tritati.",
+      "Rimetti il pollo, sfuma con il vino e aggiungi pomodori e rosmarino.",
+      "Copri e cuoci 45 minuti a fuoco basso; negli ultimi 10 minuti unisci le olive."
+    ]
+  },
+  {
+    "name": "Saltimbocca alla romana",
+    "image": "saltimbocca-alla-romana.jpg",
+    "cuisine": "Italian",
+    "course": "SECONDO",
+    "difficulty": "EASY",
+    "servings": 2,
+    "prepTimeMinutes": 10,
+    "cookTimeMinutes": 8,
+    "caloriesPerServing": 380,
+    "rating": 4.5,
+    "ingredients": [
+      {
+        "name": "fettine di vitello",
+        "quantity": "300 g"
+      },
+      {
+        "name": "prosciutto crudo",
+        "quantity": "4 fette"
+      },
+      {
+        "name": "salvia",
+        "quantity": "4 foglie"
+      },
+      {
+        "name": "burro",
+        "quantity": "30 g"
+      },
+      {
+        "name": "vino bianco",
+        "quantity": "50 ml"
+      },
+      {
+        "name": "farina",
+        "quantity": "1 cucchiaio"
+      },
+      {
+        "name": "sale",
+        "quantity": "q.b."
+      },
+      {
+        "name": "pepe nero",
+        "quantity": "q.b."
+      }
+    ],
+    "steps": [
+      "Batti leggermente le fettine e appoggia su ognuna una fetta di prosciutto e una foglia di salvia.",
+      "Fissa con uno stuzzicadenti e infarina leggermente il lato della carne.",
+      "Cuoci nel burro 2 minuti per lato, partendo dal lato del prosciutto.",
+      "Sfuma con il vino, lascia addensare il fondo e servi subito con il sughetto."
+    ]
+  },
+  {
+    "name": "Cotoletta alla milanese",
+    "image": "cotoletta-alla-milanese.jpg",
+    "cuisine": "Italian",
+    "course": "SECONDO",
+    "difficulty": "MEDIUM",
+    "servings": 2,
+    "prepTimeMinutes": 15,
+    "cookTimeMinutes": 10,
+    "caloriesPerServing": 720,
+    "rating": 4.7,
+    "ingredients": [
+      {
+        "name": "costolette di vitello",
+        "quantity": "2"
+      },
+      {
+        "name": "uova",
+        "quantity": "2"
+      },
+      {
+        "name": "pangrattato",
+        "quantity": "100 g"
+      },
+      {
+        "name": "burro",
+        "quantity": "100 g"
+      },
+      {
+        "name": "sale",
+        "quantity": "q.b."
+      },
+      {
+        "name": "limone",
+        "quantity": "1"
+      }
+    ],
+    "steps": [
+      "Batti le costolette lasciando l'osso e incidi il bordo per evitare che si arriccino.",
+      "Passale nell'uovo sbattuto e poi nel pangrattato, premendo bene.",
+      "Cuoci nel burro chiarificato a fuoco medio, 4-5 minuti per lato, finché sono dorate.",
+      "Scola su carta assorbente, sala e servi con spicchi di limone."
+    ]
+  },
+  {
+    "name": "Polpette al sugo",
+    "image": "polpette-al-sugo.jpg",
+    "cuisine": "Italian",
+    "course": "SECONDO",
+    "difficulty": "MEDIUM",
+    "servings": 4,
+    "prepTimeMinutes": 25,
+    "cookTimeMinutes": 40,
+    "caloriesPerServing": 480,
+    "rating": 4.6,
+    "ingredients": [
+      {
+        "name": "carne macinata",
+        "quantity": "500 g"
+      },
+      {
+        "name": "pane",
+        "quantity": "80 g"
+      },
+      {
+        "name": "latte",
+        "quantity": "100 ml"
+      },
+      {
+        "name": "uova",
+        "quantity": "1"
+      },
+      {
+        "name": "parmigiano",
+        "quantity": "50 g"
+      },
+      {
+        "name": "prezzemolo",
+        "quantity": "1 ciuffo"
+      },
+      {
+        "name": "aglio",
+        "quantity": "1 spicchio"
+      },
+      {
+        "name": "pomodori pelati",
+        "quantity": "700 g"
+      },
+      {
+        "name": "cipolla",
+        "quantity": "1/2"
+      },
+      {
+        "name": "basilico",
+        "quantity": "qualche foglia"
+      },
+      {
+        "name": "olio extravergine",
+        "quantity": "3 cucchiai"
+      },
+      {
+        "name": "sale",
+        "quantity": "q.b."
+      },
+      {
+        "name": "pepe nero",
+        "quantity": "q.b."
+      }
+    ],
+    "steps": [
+      "Ammolla il pane nel latte e strizzalo.",
+      "Impasta carne, pane, uovo, parmigiano, prezzemolo e aglio tritati, sale e pepe; forma delle palline.",
+      "Prepara il sugo con olio, cipolla tritata e pomodori; cuoci 10 minuti.",
+      "Adagia le polpette nel sugo, copri e cuoci 30 minuti girandole a metà; completa con il basilico."
+    ]
+  },
+  {
+    "name": "Parmigiana di melanzane",
+    "image": "parmigiana-di-melanzane.jpg",
+    "cuisine": "Italian",
+    "course": "SECONDO",
+    "difficulty": "HARD",
+    "servings": 6,
+    "prepTimeMinutes": 40,
+    "cookTimeMinutes": 60,
+    "caloriesPerServing": 520,
+    "rating": 4.8,
+    "ingredients": [
+      {
+        "name": "melanzane",
+        "quantity": "1,5 kg"
+      },
+      {
+        "name": "pomodori pelati",
+        "quantity": "800 g"
+      },
+      {
+        "name": "mozzarella",
+        "quantity": "400 g"
+      },
+      {
+        "name": "parmigiano",
+        "quantity": "100 g"
+      },
+      {
+        "name": "basilico",
+        "quantity": "1 mazzetto"
+      },
+      {
+        "name": "cipolla",
+        "quantity": "1/2"
+      },
+      {
+        "name": "olio extravergine",
+        "quantity": "3 cucchiai"
+      },
+      {
+        "name": "olio di semi",
+        "quantity": "per friggere"
+      },
+      {
+        "name": "sale",
+        "quantity": "q.b."
+      }
+    ],
+    "steps": [
+      "Taglia le melanzane a fette di mezzo centimetro, salale e lasciale spurgare 30 minuti; asciugale.",
+      "Friggi le fette nell'olio di semi e scolale su carta assorbente.",
+      "Prepara il sugo con olio, cipolla e pomodori; cuoci 20 minuti con qualche foglia di basilico.",
+      "In una teglia alterna sugo, melanzane, mozzarella a cubetti, parmigiano e basilico.",
+      "Cuoci in forno a 180 °C per 35 minuti e lascia riposare prima di tagliare."
+    ]
+  },
+  {
+    "name": "Peperonata",
+    "image": "peperonata.jpg",
+    "cuisine": "Italian",
+    "course": "CONTORNO",
+    "difficulty": "EASY",
+    "servings": 4,
+    "prepTimeMinutes": 15,
+    "cookTimeMinutes": 40,
+    "caloriesPerServing": 180,
+    "rating": 4.3,
+    "ingredients": [
+      {
+        "name": "peperoni",
+        "quantity": "4"
+      },
+      {
+        "name": "cipolla",
+        "quantity": "2"
+      },
+      {
+        "name": "pomodori pelati",
+        "quantity": "300 g"
+      },
+      {
+        "name": "aglio",
+        "quantity": "1 spicchio"
+      },
+      {
+        "name": "olio extravergine",
+        "quantity": "4 cucchiai"
+      },
+      {
+        "name": "basilico",
+        "quantity": "qualche foglia"
+      },
+      {
+        "name": "sale",
+        "quantity": "q.b."
+      }
+    ],
+    "steps": [
+      "Pulisci i peperoni e tagliali a falde; affetta le cipolle.",
+      "Fai appassire cipolle e aglio nell'olio per 5 minuti.",
+      "Aggiungi i peperoni, sala, copri e cuoci 15 minuti.",
+      "Unisci i pomodori e cuoci altri 20 minuti senza coperchio; completa con il basilico."
+    ]
+  },
+  {
+    "name": "Caponata",
+    "image": "caponata.jpg",
+    "cuisine": "Italian",
+    "course": "CONTORNO",
+    "difficulty": "MEDIUM",
+    "servings": 4,
+    "prepTimeMinutes": 30,
+    "cookTimeMinutes": 40,
+    "caloriesPerServing": 320,
+    "rating": 4.6,
+    "ingredients": [
+      {
+        "name": "melanzane",
+        "quantity": "2"
+      },
+      {
+        "name": "sedano",
+        "quantity": "2 coste"
+      },
+      {
+        "name": "cipolla",
+        "quantity": "1"
+      },
+      {
+        "name": "pomodori pelati",
+        "quantity": "300 g"
+      },
+      {
+        "name": "olive verdi",
+        "quantity": "80 g"
+      },
+      {
+        "name": "capperi",
+        "quantity": "2 cucchiai"
+      },
+      {
+        "name": "aceto di vino",
+        "quantity": "50 ml"
+      },
+      {
+        "name": "zucchero",
+        "quantity": "2 cucchiai"
+      },
+      {
+        "name": "pinoli",
+        "quantity": "20 g"
+      },
+      {
+        "name": "basilico",
+        "quantity": "qualche foglia"
+      },
+      {
+        "name": "olio extravergine",
+        "quantity": "3 cucchiai"
+      },
+      {
+        "name": "olio di semi",
+        "quantity": "per friggere"
+      },
+      {
+        "name": "sale",
+        "quantity": "q.b."
+      }
+    ],
+    "steps": [
+      "Taglia le melanzane a cubetti e friggile nell'olio di semi; scolale.",
+      "Sbollenta il sedano a pezzi per 2 minuti.",
+      "Fai appassire la cipolla nell'olio extravergine, aggiungi sedano, pomodori, olive, capperi e pinoli; cuoci 10 minuti.",
+      "Unisci le melanzane, poi aceto e zucchero per l'agrodolce; cuoci 5 minuti.",
+      "Lascia raffreddare: la caponata è più buona tiepida o il giorno dopo."
+    ]
+  },
+  {
+    "name": "Vitello tonnato",
+    "image": "vitello-tonnato.jpg",
+    "cuisine": "Italian",
+    "course": "ANTIPASTO",
+    "difficulty": "MEDIUM",
+    "servings": 6,
+    "prepTimeMinutes": 30,
+    "cookTimeMinutes": 50,
+    "caloriesPerServing": 420,
+    "rating": 4.6,
+    "ingredients": [
+      {
+        "name": "girello di vitello",
+        "quantity": "800 g"
+      },
+      {
+        "name": "tonno sott'olio",
+        "quantity": "200 g"
+      },
+      {
+        "name": "uova",
+        "quantity": "2"
+      },
+      {
+        "name": "acciughe",
+        "quantity": "3 filetti"
+      },
+      {
+        "name": "capperi",
+        "quantity": "2 cucchiai"
+      },
+      {
+        "name": "carota",
+        "quantity": "1"
+      },
+      {
+        "name": "sedano",
+        "quantity": "1 costa"
+      },
+      {
+        "name": "cipolla",
+        "quantity": "1"
+      },
+      {
+        "name": "vino bianco",
+        "quantity": "250 ml"
+      },
+      {
+        "name": "olio extravergine",
+        "quantity": "4 cucchiai"
+      },
+      {
+        "name": "sale",
+        "quantity": "q.b."
+      }
+    ],
+    "steps": [
+      "Cuoci il girello in acqua con vino, carota, sedano e cipolla per circa 50 minuti; lascialo raffreddare nel brodo.",
+      "Rassoda le uova (9 minuti di bollitura) e tieni i tuorli.",
+      "Frulla tonno, tuorli, acciughe, capperi e olio, allungando con un po' di brodo fino a ottenere una salsa liscia.",
+      "Affetta il vitello sottilmente e coprilo con la salsa; riposa in frigorifero almeno 2 ore."
+    ]
+  },
+  {
+    "name": "Scaloppine al limone",
+    "image": "scaloppine-al-limone.jpg",
+    "cuisine": "Italian",
+    "course": "SECONDO",
+    "difficulty": "EASY",
+    "servings": 2,
+    "prepTimeMinutes": 10,
+    "cookTimeMinutes": 10,
+    "caloriesPerServing": 350,
+    "rating": 4.4,
+    "ingredients": [
+      {
+        "name": "fettine di vitello",
+        "quantity": "300 g"
+      },
+      {
+        "name": "farina",
+        "quantity": "30 g"
+      },
+      {
+        "name": "burro",
+        "quantity": "40 g"
+      },
+      {
+        "name": "limone",
+        "quantity": "1"
+      },
+      {
+        "name": "prezzemolo",
+        "quantity": "1 ciuffo"
+      },
+      {
+        "name": "sale",
+        "quantity": "q.b."
+      },
+      {
+        "name": "pepe nero",
+        "quantity": "q.b."
+      }
+    ],
+    "steps": [
+      "Batti le fettine e infarinale, scuotendo la farina in eccesso.",
+      "Rosolale nel burro 1-2 minuti per lato; sala e pepa.",
+      "Aggiungi il succo di limone e un cucchiaio d'acqua e lascia addensare il fondo.",
+      "Servi con il sughetto e il prezzemolo tritato."
+    ]
+  },
+  {
+    "name": "Insalata caprese",
+    "image": "insalata-caprese.jpg",
+    "cuisine": "Italian",
+    "course": "ANTIPASTO",
+    "difficulty": "EASY",
+    "servings": 2,
+    "prepTimeMinutes": 10,
+    "cookTimeMinutes": 0,
+    "caloriesPerServing": 380,
+    "rating": 4.6,
+    "ingredients": [
+      {
+        "name": "pomodori",
+        "quantity": "3"
+      },
+      {
+        "name": "mozzarella",
+        "quantity": "250 g"
+      },
+      {
+        "name": "basilico",
+        "quantity": "qualche foglia"
+      },
+      {
+        "name": "olio extravergine",
+        "quantity": "3 cucchiai"
+      },
+      {
+        "name": "origano",
+        "quantity": "q.b."
+      },
+      {
+        "name": "sale",
+        "quantity": "q.b."
+      }
+    ],
+    "steps": [
+      "Taglia pomodori e mozzarella a fette dello stesso spessore.",
+      "Alternali nel piatto con le foglie di basilico.",
+      "Condisci con sale, origano e olio extravergine a crudo."
+    ]
+  },
+  {
+    "name": "Panzanella",
+    "image": "panzanella.jpg",
+    "cuisine": "Italian",
+    "course": "ANTIPASTO",
+    "difficulty": "EASY",
+    "servings": 4,
+    "prepTimeMinutes": 30,
+    "cookTimeMinutes": 0,
+    "caloriesPerServing": 280,
+    "rating": 4.3,
+    "ingredients": [
+      {
+        "name": "pane",
+        "quantity": "300 g"
+      },
+      {
+        "name": "pomodori",
+        "quantity": "4"
+      },
+      {
+        "name": "cetriolo",
+        "quantity": "1"
+      },
+      {
+        "name": "cipolla rossa",
+        "quantity": "1"
+      },
+      {
+        "name": "basilico",
+        "quantity": "qualche foglia"
+      },
+      {
+        "name": "aceto di vino",
+        "quantity": "2 cucchiai"
+      },
+      {
+        "name": "olio extravergine",
+        "quantity": "5 cucchiai"
+      },
+      {
+        "name": "sale",
+        "quantity": "q.b."
+      }
+    ],
+    "steps": [
+      "Ammolla il pane raffermo in acqua e aceto per 10 minuti, poi strizzalo bene e sbriciolalo.",
+      "Taglia pomodori e cetriolo a pezzi e la cipolla a fettine sottili.",
+      "Unisci pane e verdure, condisci con olio, sale e basilico.",
+      "Lascia riposare in frigorifero 20 minuti prima di servire."
+    ]
+  },
+  {
+    "name": "Bruschetta al pomodoro",
+    "image": "bruschetta-al-pomodoro.jpg",
+    "cuisine": "Italian",
+    "course": "ANTIPASTO",
+    "difficulty": "EASY",
+    "servings": 4,
+    "prepTimeMinutes": 10,
+    "cookTimeMinutes": 5,
+    "caloriesPerServing": 190,
+    "rating": 4.4,
+    "ingredients": [
+      {
+        "name": "pane",
+        "quantity": "8 fette"
+      },
+      {
+        "name": "pomodori",
+        "quantity": "4"
+      },
+      {
+        "name": "aglio",
+        "quantity": "1 spicchio"
+      },
+      {
+        "name": "basilico",
+        "quantity": "qualche foglia"
+      },
+      {
+        "name": "olio extravergine",
+        "quantity": "4 cucchiai"
+      },
+      {
+        "name": "origano",
+        "quantity": "q.b."
+      },
+      {
+        "name": "sale",
+        "quantity": "q.b."
+      }
+    ],
+    "steps": [
+      "Taglia i pomodori a cubetti e condiscili con olio, sale, origano e basilico.",
+      "Abbrustolisci le fette di pane in forno o sulla griglia.",
+      "Strofina l'aglio sul pane ancora caldo.",
+      "Distribuisci i pomodori sulle fette e servi subito."
+    ]
+  },
+  {
+    "name": "Focaccia genovese",
+    "image": "focaccia-genovese.jpg",
+    "cuisine": "Italian",
+    "course": "LIEVITATO",
+    "difficulty": "MEDIUM",
+    "servings": 6,
+    "prepTimeMinutes": 240,
+    "cookTimeMinutes": 20,
+    "caloriesPerServing": 330,
+    "rating": 4.7,
+    "ingredients": [
+      {
+        "name": "farina",
+        "quantity": "500 g"
+      },
+      {
+        "name": "lievito",
+        "quantity": "10 g"
+      },
+      {
+        "name": "olio extravergine",
+        "quantity": "80 ml"
+      },
+      {
+        "name": "zucchero",
+        "quantity": "1 cucchiaino"
+      },
+      {
+        "name": "sale",
+        "quantity": "15 g"
+      }
+    ],
+    "steps": [
+      "Sciogli lievito e zucchero in 300 ml di acqua tiepida, aggiungi la farina, 30 ml di olio e il sale; impasta 10 minuti.",
+      "Lascia lievitare l'impasto coperto per 2 ore.",
+      "Stendilo con le mani in una teglia unta e lascia lievitare ancora 1 ora.",
+      "Premi la superficie con i polpastrelli e versa un'emulsione di olio, acqua e sale grosso.",
+      "Cuoci in forno a 230 °C per 18-20 minuti finché è dorata."
+    ]
+  },
+  {
+    "name": "Arancini al ragù",
+    "image": "arancini.jpg",
+    "cuisine": "Italian",
+    "course": "ANTIPASTO",
+    "difficulty": "HARD",
+    "servings": 6,
+    "prepTimeMinutes": 60,
+    "cookTimeMinutes": 30,
+    "caloriesPerServing": 450,
+    "rating": 4.7,
+    "ingredients": [
+      {
+        "name": "riso",
+        "quantity": "500 g"
+      },
+      {
+        "name": "zafferano",
+        "quantity": "1 bustina"
+      },
+      {
+        "name": "burro",
+        "quantity": "30 g"
+      },
+      {
+        "name": "parmigiano",
+        "quantity": "60 g"
+      },
+      {
+        "name": "carne macinata",
+        "quantity": "200 g"
+      },
+      {
+        "name": "piselli",
+        "quantity": "100 g"
+      },
+      {
+        "name": "passata di pomodoro",
+        "quantity": "200 ml"
+      },
+      {
+        "name": "cipolla",
+        "quantity": "1/2"
+      },
+      {
+        "name": "caciocavallo",
+        "quantity": "100 g"
+      },
+      {
+        "name": "farina",
+        "quantity": "100 g"
+      },
+      {
+        "name": "pangrattato",
+        "quantity": "200 g"
+      },
+      {
+        "name": "olio di semi",
+        "quantity": "per friggere"
+      },
+      {
+        "name": "sale",
+        "quantity": "q.b."
+      }
+    ],
+    "steps": [
+      "Cuoci il riso in acqua salata con lo zafferano, condiscilo con burro e parmigiano e lascialo raffreddare.",
+      "Prepara un ragù denso con cipolla, carne, passata e piselli (circa 30 minuti).",
+      "Prendi un po' di riso, fai un incavo, metti ragù e un cubetto di caciocavallo e chiudi a palla o a cono.",
+      "Passa gli arancini in una pastella di farina e acqua e poi nel pangrattato.",
+      "Friggi in olio di semi a 170 °C finché sono dorati."
+    ]
+  },
+  {
+    "name": "Panna cotta",
+    "image": "panna-cotta.jpg",
+    "cuisine": "Italian",
+    "course": "DESSERT",
+    "difficulty": "EASY",
+    "servings": 4,
+    "prepTimeMinutes": 15,
+    "cookTimeMinutes": 5,
+    "caloriesPerServing": 350,
+    "rating": 4.6,
+    "ingredients": [
+      {
+        "name": "panna fresca",
+        "quantity": "500 ml"
+      },
+      {
+        "name": "zucchero",
+        "quantity": "80 g"
+      },
+      {
+        "name": "colla di pesce",
+        "quantity": "8 g"
+      },
+      {
+        "name": "vaniglia",
+        "quantity": "1 baccello"
+      }
+    ],
+    "steps": [
+      "Ammolla la colla di pesce in acqua fredda per 10 minuti.",
+      "Scalda la panna con zucchero e semi di vaniglia senza farla bollire.",
+      "Spegni e scioglici la colla di pesce ben strizzata.",
+      "Versa negli stampini e lascia rassodare in frigorifero almeno 4 ore."
+    ]
+  },
+  {
+    "name": "Torta di mele",
+    "image": "torta-di-mele.jpg",
+    "cuisine": "Italian",
+    "course": "DESSERT",
+    "difficulty": "EASY",
+    "servings": 8,
+    "prepTimeMinutes": 20,
+    "cookTimeMinutes": 45,
+    "caloriesPerServing": 310,
+    "rating": 4.6,
+    "ingredients": [
+      {
+        "name": "farina",
+        "quantity": "250 g"
+      },
+      {
+        "name": "zucchero",
+        "quantity": "150 g"
+      },
+      {
+        "name": "uova",
+        "quantity": "3"
+      },
+      {
+        "name": "burro",
+        "quantity": "100 g"
+      },
+      {
+        "name": "latte",
+        "quantity": "100 ml"
+      },
+      {
+        "name": "lievito",
+        "quantity": "1 bustina"
+      },
+      {
+        "name": "mele",
+        "quantity": "3"
+      },
+      {
+        "name": "limone",
+        "quantity": "1"
+      }
+    ],
+    "steps": [
+      "Monta le uova con lo zucchero finché sono chiare e spumose.",
+      "Aggiungi burro fuso, latte, scorza di limone e infine farina e lievito setacciati.",
+      "Sbuccia le mele, tagliane metà a cubetti da unire all'impasto e metà a fettine per decorare.",
+      "Versa in una tortiera imburrata, disponi le fettine in superficie e cuoci a 180 °C per 45 minuti."
+    ]
+  },
+  {
+    "name": "Crostata di marmellata",
+    "image": "crostata-di-marmellata.jpg",
+    "cuisine": "Italian",
+    "course": "DESSERT",
+    "difficulty": "MEDIUM",
+    "servings": 8,
+    "prepTimeMinutes": 30,
+    "cookTimeMinutes": 35,
+    "caloriesPerServing": 360,
+    "rating": 4.5,
+    "ingredients": [
+      {
+        "name": "farina",
+        "quantity": "300 g"
+      },
+      {
+        "name": "burro",
+        "quantity": "150 g"
+      },
+      {
+        "name": "zucchero",
+        "quantity": "120 g"
+      },
+      {
+        "name": "uova",
+        "quantity": "2"
+      },
+      {
+        "name": "limone",
+        "quantity": "1"
+      },
+      {
+        "name": "marmellata",
+        "quantity": "350 g"
+      }
+    ],
+    "steps": [
+      "Impasta velocemente farina, burro freddo a pezzetti, zucchero, uova e scorza di limone.",
+      "Avvolgi la frolla nella pellicola e falla riposare in frigorifero 30 minuti.",
+      "Stendi due terzi della pasta in una teglia, bucherella il fondo e distribuisci la marmellata.",
+      "Con la pasta rimasta forma delle strisce a griglia e cuoci a 180 °C per 35 minuti."
+    ]
+  },
+  {
+    "name": "Salame di cioccolato",
+    "image": "salame-di-cioccolato.jpg",
+    "cuisine": "Italian",
+    "course": "DESSERT",
+    "difficulty": "EASY",
+    "servings": 8,
+    "prepTimeMinutes": 20,
+    "cookTimeMinutes": 0,
+    "caloriesPerServing": 330,
+    "rating": 4.5,
+    "ingredients": [
+      {
+        "name": "biscotti secchi",
+        "quantity": "200 g"
+      },
+      {
+        "name": "cioccolato fondente",
+        "quantity": "150 g"
+      },
+      {
+        "name": "burro",
+        "quantity": "100 g"
+      },
+      {
+        "name": "zucchero",
+        "quantity": "60 g"
+      },
+      {
+        "name": "cacao amaro",
+        "quantity": "20 g"
+      },
+      {
+        "name": "latte",
+        "quantity": "3 cucchiai"
+      }
+    ],
+    "steps": [
+      "Sciogli cioccolato e burro a bagnomaria e lascia intiepidire.",
+      "Sbriciola grossolanamente i biscotti.",
+      "Unisci cioccolato, zucchero, cacao, latte e biscotti fino a ottenere un composto compatto.",
+      "Forma un cilindro con la carta forno e lascia rassodare in frigorifero almeno 4 ore; taglia a fette."
+    ]
+  },
+  {
+    "name": "Torta caprese",
+    "image": "torta-caprese.png",
+    "cuisine": "Italian",
+    "course": "DESSERT",
+    "difficulty": "MEDIUM",
+    "servings": 8,
+    "prepTimeMinutes": 20,
+    "cookTimeMinutes": 45,
+    "caloriesPerServing": 420,
+    "rating": 4.7,
+    "ingredients": [
+      {
+        "name": "mandorle",
+        "quantity": "200 g"
+      },
+      {
+        "name": "cioccolato fondente",
+        "quantity": "200 g"
+      },
+      {
+        "name": "burro",
+        "quantity": "150 g"
+      },
+      {
+        "name": "zucchero",
+        "quantity": "150 g"
+      },
+      {
+        "name": "uova",
+        "quantity": "4"
+      },
+      {
+        "name": "sale",
+        "quantity": "1 pizzico"
+      }
+    ],
+    "steps": [
+      "Trita finemente le mandorle con un cucchiaio di zucchero.",
+      "Sciogli cioccolato e burro a bagnomaria.",
+      "Monta i tuorli con lo zucchero, unisci cioccolato e mandorle, poi gli albumi montati a neve con il sale.",
+      "Cuoci in una tortiera a 170 °C per 45 minuti: l'interno deve restare umido."
+    ]
+  },
+  {
+    "name": "Hummus",
+    "image": "hummus.jpg",
+    "cuisine": "Middle Eastern",
+    "course": "ANTIPASTO",
+    "difficulty": "EASY",
+    "servings": 4,
+    "prepTimeMinutes": 10,
+    "cookTimeMinutes": 0,
+    "caloriesPerServing": 210,
+    "rating": 4.4,
+    "ingredients": [
+      {
+        "name": "ceci",
+        "quantity": "400 g lessati"
+      },
+      {
+        "name": "tahina",
+        "quantity": "3 cucchiai"
+      },
+      {
+        "name": "limone",
+        "quantity": "1"
+      },
+      {
+        "name": "aglio",
+        "quantity": "1 spicchio"
+      },
+      {
+        "name": "olio extravergine",
+        "quantity": "3 cucchiai"
+      },
+      {
+        "name": "cumino",
+        "quantity": "1/2 cucchiaino"
+      },
+      {
+        "name": "paprika",
+        "quantity": "q.b."
+      },
+      {
+        "name": "sale",
+        "quantity": "q.b."
+      }
+    ],
+    "steps": [
+      "Scola i ceci tenendo un po' del loro liquido.",
+      "Frulla ceci, tahina, succo di limone, aglio, cumino e sale.",
+      "Aggiungi liquido dei ceci e olio fino a ottenere una crema liscia.",
+      "Servi con un filo d'olio e una spolverata di paprika."
+    ]
+  },
+  {
+    "name": "Guacamole",
+    "image": "guacamole.jpg",
+    "cuisine": "Mexican",
+    "course": "ANTIPASTO",
+    "difficulty": "EASY",
+    "servings": 4,
+    "prepTimeMinutes": 15,
+    "cookTimeMinutes": 0,
+    "caloriesPerServing": 180,
+    "rating": 4.5,
+    "ingredients": [
+      {
+        "name": "avocado",
+        "quantity": "3"
+      },
+      {
+        "name": "lime",
+        "quantity": "1"
+      },
+      {
+        "name": "cipolla rossa",
+        "quantity": "1/2"
+      },
+      {
+        "name": "pomodori",
+        "quantity": "1"
+      },
+      {
+        "name": "coriandolo",
+        "quantity": "1 ciuffo"
+      },
+      {
+        "name": "peperoncino",
+        "quantity": "1"
+      },
+      {
+        "name": "sale",
+        "quantity": "q.b."
+      }
+    ],
+    "steps": [
+      "Schiaccia la polpa degli avocado con una forchetta, lasciandola un po' grossolana.",
+      "Aggiungi subito il succo di lime perché non annerisca.",
+      "Unisci cipolla, pomodoro senza semi e peperoncino tritati finemente.",
+      "Completa con coriandolo e sale e servi subito."
+    ]
+  },
+  {
+    "name": "Shakshuka",
+    "image": "shakshuka.jpg",
+    "cuisine": "Middle Eastern",
+    "course": "SECONDO",
+    "difficulty": "EASY",
+    "servings": 2,
+    "prepTimeMinutes": 10,
+    "cookTimeMinutes": 25,
+    "caloriesPerServing": 330,
+    "rating": 4.6,
+    "ingredients": [
+      {
+        "name": "uova",
+        "quantity": "4"
+      },
+      {
+        "name": "pomodori pelati",
+        "quantity": "400 g"
+      },
+      {
+        "name": "peperoni",
+        "quantity": "1"
+      },
+      {
+        "name": "cipolla",
+        "quantity": "1"
+      },
+      {
+        "name": "aglio",
+        "quantity": "2 spicchi"
+      },
+      {
+        "name": "cumino",
+        "quantity": "1 cucchiaino"
+      },
+      {
+        "name": "paprika",
+        "quantity": "1 cucchiaino"
+      },
+      {
+        "name": "peperoncino",
+        "quantity": "1"
+      },
+      {
+        "name": "olio extravergine",
+        "quantity": "2 cucchiai"
+      },
+      {
+        "name": "prezzemolo",
+        "quantity": "1 ciuffo"
+      },
+      {
+        "name": "sale",
+        "quantity": "q.b."
+      }
+    ],
+    "steps": [
+      "Fai appassire cipolla e peperone a striscioline nell'olio per 8 minuti.",
+      "Aggiungi aglio, cumino, paprika e peperoncino e tosta un minuto.",
+      "Unisci i pomodori, sala e cuoci 10 minuti finché il sugo si addensa.",
+      "Crea quattro incavi, rompi dentro le uova e cuoci coperto 5-7 minuti; completa con il prezzemolo."
+    ]
+  },
+  {
+    "name": "Crêpes",
+    "image": "crepes.jpg",
+    "cuisine": "French",
+    "course": "DESSERT",
+    "difficulty": "EASY",
+    "servings": 4,
+    "prepTimeMinutes": 40,
+    "cookTimeMinutes": 20,
+    "caloriesPerServing": 230,
+    "rating": 4.5,
+    "ingredients": [
+      {
+        "name": "farina",
+        "quantity": "125 g"
+      },
+      {
+        "name": "latte",
+        "quantity": "250 ml"
+      },
+      {
+        "name": "uova",
+        "quantity": "2"
+      },
+      {
+        "name": "burro",
+        "quantity": "20 g"
+      },
+      {
+        "name": "zucchero",
+        "quantity": "1 cucchiaio"
+      },
+      {
+        "name": "sale",
+        "quantity": "1 pizzico"
+      }
+    ],
+    "steps": [
+      "Sbatti uova, zucchero e sale, aggiungi la farina e poi il latte a filo senza formare grumi.",
+      "Unisci il burro fuso e lascia riposare la pastella 30 minuti.",
+      "Ungi una padella antiaderente e versa un mestolino di pastella ruotando per distribuirla.",
+      "Cuoci un minuto per lato e farcisci a piacere, dolce o salato."
+    ]
+  },
+  {
+    "name": "Chili con carne",
+    "image": "chili-con-carne.jpg",
+    "cuisine": "Tex-Mex",
+    "course": "SECONDO",
+    "difficulty": "MEDIUM",
+    "servings": 4,
+    "prepTimeMinutes": 15,
+    "cookTimeMinutes": 90,
+    "caloriesPerServing": 520,
+    "rating": 4.5,
+    "ingredients": [
+      {
+        "name": "carne macinata",
+        "quantity": "500 g"
+      },
+      {
+        "name": "fagioli rossi",
+        "quantity": "400 g"
+      },
+      {
+        "name": "pomodori pelati",
+        "quantity": "400 g"
+      },
+      {
+        "name": "cipolla",
+        "quantity": "1"
+      },
+      {
+        "name": "aglio",
+        "quantity": "2 spicchi"
+      },
+      {
+        "name": "peperoni",
+        "quantity": "1"
+      },
+      {
+        "name": "peperoncino in polvere",
+        "quantity": "1 cucchiaio"
+      },
+      {
+        "name": "cumino",
+        "quantity": "1 cucchiaino"
+      },
+      {
+        "name": "olio extravergine",
+        "quantity": "2 cucchiai"
+      },
+      {
+        "name": "sale",
+        "quantity": "q.b."
+      }
+    ],
+    "steps": [
+      "Fai appassire cipolla, aglio e peperone nell'olio.",
+      "Aggiungi la carne e rosolala bene, poi le spezie.",
+      "Unisci i pomodori, sala e cuoci a fuoco basso, coperto, per 1 ora.",
+      "Aggiungi i fagioli scolati e cuoci altri 20-30 minuti finché il chili è denso."
+    ]
+  },
+  {
+    "name": "Insalata greca",
+    "image": "insalata-greca.jpg",
+    "cuisine": "Greek",
+    "course": "CONTORNO",
+    "difficulty": "EASY",
+    "servings": 2,
+    "prepTimeMinutes": 15,
+    "cookTimeMinutes": 0,
+    "caloriesPerServing": 320,
+    "rating": 4.5,
+    "ingredients": [
+      {
+        "name": "pomodori",
+        "quantity": "3"
+      },
+      {
+        "name": "cetriolo",
+        "quantity": "1"
+      },
+      {
+        "name": "cipolla rossa",
+        "quantity": "1/2"
+      },
+      {
+        "name": "peperoni",
+        "quantity": "1"
+      },
+      {
+        "name": "olive nere",
+        "quantity": "60 g"
+      },
+      {
+        "name": "feta",
+        "quantity": "150 g"
+      },
+      {
+        "name": "origano",
+        "quantity": "q.b."
+      },
+      {
+        "name": "olio extravergine",
+        "quantity": "3 cucchiai"
+      },
+      {
+        "name": "sale",
+        "quantity": "q.b."
+      }
+    ],
+    "steps": [
+      "Taglia pomodori e cetriolo a pezzi, il peperone a strisce e la cipolla ad anelli sottili.",
+      "Unisci le verdure con le olive e condisci con sale e olio.",
+      "Adagia la feta a fetta intera o a cubetti sopra l'insalata.",
+      "Completa con origano e un ultimo filo d'olio."
+    ]
+  },
+  {
+    "name": "Pizza marinara",
+    "image": "pizza-marinara.jpg",
+    "cuisine": "Italian",
+    "course": "LIEVITATO",
+    "difficulty": "HARD",
+    "servings": 2,
+    "prepTimeMinutes": 120,
+    "cookTimeMinutes": 10,
+    "caloriesPerServing": 700,
+    "rating": 4.6,
+    "ingredients": [
+      {
+        "name": "farina",
+        "quantity": "300 g"
+      },
+      {
+        "name": "lievito",
+        "quantity": "5 g"
+      },
+      {
+        "name": "pomodori pelati",
+        "quantity": "200 g"
+      },
+      {
+        "name": "aglio",
+        "quantity": "2 spicchi"
+      },
+      {
+        "name": "origano",
+        "quantity": "q.b."
+      },
+      {
+        "name": "olio extravergine",
+        "quantity": "3 cucchiai"
+      },
+      {
+        "name": "sale",
+        "quantity": "q.b."
+      }
+    ],
+    "steps": [
+      "Impasta farina, acqua, lievito e sale; lascia lievitare 2 ore.",
+      "Stendi l'impasto e condisci con i pomodori schiacciati e un pizzico di sale.",
+      "Distribuisci l'aglio a fettine sottili e l'origano.",
+      "Cuoci in forno alla massima temperatura per 8-10 minuti e completa con un filo d'olio a crudo."
+    ]
+  },
+  {
+    "name": "Calzone",
+    "image": "calzone.jpg",
+    "cuisine": "Italian",
+    "course": "LIEVITATO",
+    "difficulty": "HARD",
+    "servings": 2,
+    "prepTimeMinutes": 120,
+    "cookTimeMinutes": 20,
+    "caloriesPerServing": 900,
+    "rating": 4.5,
+    "ingredients": [
+      {
+        "name": "farina",
+        "quantity": "300 g"
+      },
+      {
+        "name": "lievito",
+        "quantity": "5 g"
+      },
+      {
+        "name": "mozzarella",
+        "quantity": "200 g"
+      },
+      {
+        "name": "ricotta",
+        "quantity": "150 g"
+      },
+      {
+        "name": "prosciutto cotto",
+        "quantity": "100 g"
+      },
+      {
+        "name": "pomodori pelati",
+        "quantity": "100 g"
+      },
+      {
+        "name": "olio extravergine",
+        "quantity": "2 cucchiai"
+      },
+      {
+        "name": "sale",
+        "quantity": "q.b."
+      }
+    ],
+    "steps": [
+      "Impasta farina, acqua, lievito e sale; lascia lievitare 2 ore e dividi in due panetti.",
+      "Mescola ricotta, mozzarella a cubetti e prosciutto cotto a pezzetti.",
+      "Stendi ogni panetto in un disco, farcisci metà con il ripieno e chiudi a mezzaluna sigillando bene il bordo.",
+      "Condisci la superficie con poco pomodoro e olio e cuoci in forno a 250 °C per 15-20 minuti."
+    ]
+  },
+  {
+    "name": "Piadina romagnola",
+    "image": "piadina-romagnola.jpg",
+    "cuisine": "Italian",
+    "course": "LIEVITATO",
+    "difficulty": "MEDIUM",
+    "servings": 4,
+    "prepTimeMinutes": 40,
+    "cookTimeMinutes": 10,
+    "caloriesPerServing": 480,
+    "rating": 4.6,
+    "ingredients": [
+      {
+        "name": "farina",
+        "quantity": "500 g"
+      },
+      {
+        "name": "strutto",
+        "quantity": "80 g"
+      },
+      {
+        "name": "bicarbonato",
+        "quantity": "1/2 cucchiaino"
+      },
+      {
+        "name": "sale",
+        "quantity": "10 g"
+      },
+      {
+        "name": "prosciutto crudo",
+        "quantity": "150 g"
+      },
+      {
+        "name": "squacquerone",
+        "quantity": "200 g"
+      },
+      {
+        "name": "rucola",
+        "quantity": "1 mazzetto"
+      }
+    ],
+    "steps": [
+      "Impasta farina, strutto, bicarbonato, sale e circa 220 ml di acqua tiepida fino a ottenere un impasto liscio.",
+      "Lascia riposare coperto 30 minuti e dividi in 4 palline.",
+      "Stendi ogni pallina in un disco sottile e cuocilo su una padella di ghisa ben calda, 2 minuti per lato, bucherellando le bolle.",
+      "Farcisci ancora calda con squacquerone, prosciutto crudo e rucola, e piega a metà."
+    ]
+  },
+  {
+    "name": "Focaccia barese",
+    "image": "focaccia-barese.jpg",
+    "cuisine": "Italian",
+    "course": "LIEVITATO",
+    "difficulty": "MEDIUM",
+    "servings": 6,
+    "prepTimeMinutes": 180,
+    "cookTimeMinutes": 25,
+    "caloriesPerServing": 340,
+    "rating": 4.7,
+    "ingredients": [
+      {
+        "name": "semola rimacinata",
+        "quantity": "250 g"
+      },
+      {
+        "name": "farina",
+        "quantity": "250 g"
+      },
+      {
+        "name": "patate",
+        "quantity": "1"
+      },
+      {
+        "name": "lievito",
+        "quantity": "10 g"
+      },
+      {
+        "name": "pomodori",
+        "quantity": "300 g"
+      },
+      {
+        "name": "olive verdi",
+        "quantity": "50 g"
+      },
+      {
+        "name": "origano",
+        "quantity": "q.b."
+      },
+      {
+        "name": "olio extravergine",
+        "quantity": "6 cucchiai"
+      },
+      {
+        "name": "sale",
+        "quantity": "12 g"
+      }
+    ],
+    "steps": [
+      "Lessa la patata e schiacciala.",
+      "Impasta semola, farina, patata, lievito, sale e circa 330 ml di acqua; lascia lievitare 2 ore.",
+      "Ungi abbondantemente una teglia tonda, stendi l'impasto con le dita e lascia lievitare ancora 30 minuti.",
+      "Premi sulla superficie i pomodori schiacciati e le olive, condisci con origano, sale e olio.",
+      "Cuoci in forno a 230 °C per 25 minuti, finché il fondo è croccante."
+    ]
+  },
+  {
+    "name": "Carciofi alla romana",
+    "image": "carciofi-alla-romana.jpg",
+    "cuisine": "Italian",
+    "course": "CONTORNO",
+    "difficulty": "MEDIUM",
+    "servings": 4,
+    "prepTimeMinutes": 25,
+    "cookTimeMinutes": 30,
+    "caloriesPerServing": 150,
+    "rating": 4.6,
+    "ingredients": [
+      {
+        "name": "carciofi",
+        "quantity": "4"
+      },
+      {
+        "name": "aglio",
+        "quantity": "2 spicchi"
+      },
+      {
+        "name": "mentuccia",
+        "quantity": "1 ciuffo"
+      },
+      {
+        "name": "prezzemolo",
+        "quantity": "1 ciuffo"
+      },
+      {
+        "name": "limone",
+        "quantity": "1"
+      },
+      {
+        "name": "olio extravergine",
+        "quantity": "6 cucchiai"
+      },
+      {
+        "name": "sale",
+        "quantity": "q.b."
+      },
+      {
+        "name": "pepe nero",
+        "quantity": "q.b."
+      }
+    ],
+    "steps": [
+      "Togli le foglie esterne più dure, taglia le punte e pela il gambo; metti i carciofi in acqua e limone.",
+      "Trita aglio, mentuccia e prezzemolo con sale e pepe e riempi il centro dei carciofi allargando le foglie.",
+      "Disponi i carciofi a testa in giù in una casseruola stretta, con l'olio e acqua fino a metà altezza.",
+      "Copri e cuoci a fuoco basso per 30 minuti, finché sono teneri; servi con il fondo di cottura."
+    ]
+  },
+  {
+    "name": "Insalata di arance",
+    "image": "insalata-di-arance.jpg",
+    "cuisine": "Italian",
+    "course": "CONTORNO",
+    "difficulty": "EASY",
+    "servings": 4,
+    "prepTimeMinutes": 15,
+    "cookTimeMinutes": 0,
+    "caloriesPerServing": 160,
+    "rating": 4.4,
+    "ingredients": [
+      {
+        "name": "arance",
+        "quantity": "4"
+      },
+      {
+        "name": "cipolla rossa",
+        "quantity": "1"
+      },
+      {
+        "name": "olive nere",
+        "quantity": "50 g"
+      },
+      {
+        "name": "olio extravergine",
+        "quantity": "3 cucchiai"
+      },
+      {
+        "name": "sale",
+        "quantity": "q.b."
+      },
+      {
+        "name": "pepe nero",
+        "quantity": "q.b."
+      }
+    ],
+    "steps": [
+      "Pela le arance a vivo, eliminando anche la pellicina bianca, e tagliale a fette.",
+      "Affetta sottilmente la cipolla rossa.",
+      "Disponi arance, cipolla e olive in un piatto.",
+      "Condisci con olio, sale e pepe e lascia insaporire 10 minuti prima di servire."
+    ]
+  },
+  {
+    "name": "Patate al forno",
+    "image": "patate-al-forno.jpg",
+    "cuisine": "Italian",
+    "course": "CONTORNO",
+    "difficulty": "EASY",
+    "servings": 4,
+    "prepTimeMinutes": 15,
+    "cookTimeMinutes": 45,
+    "caloriesPerServing": 230,
+    "rating": 4.6,
+    "ingredients": [
+      {
+        "name": "patate",
+        "quantity": "1 kg"
+      },
+      {
+        "name": "rosmarino",
+        "quantity": "2 rametti"
+      },
+      {
+        "name": "aglio",
+        "quantity": "2 spicchi"
+      },
+      {
+        "name": "olio extravergine",
+        "quantity": "5 cucchiai"
+      },
+      {
+        "name": "sale",
+        "quantity": "q.b."
+      },
+      {
+        "name": "pepe nero",
+        "quantity": "q.b."
+      }
+    ],
+    "steps": [
+      "Sbuccia le patate e tagliale a spicchi; sciacquale e asciugale bene.",
+      "Condiscile in una teglia con olio, aglio in camicia, rosmarino, sale e pepe.",
+      "Cuoci in forno a 200 °C per 45 minuti, girandole a metà cottura.",
+      "Servi quando sono dorate fuori e morbide dentro."
+    ]
+  }
+]

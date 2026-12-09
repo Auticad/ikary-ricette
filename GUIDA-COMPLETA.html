@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ikary Ricette: guida completa (Spring Boot, React, Spring Security, Spring AI)</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:wght@400;600;700&display=swap');
+:root { --accent:#e6a817; }
+* { box-sizing: border-box; }
+html, body { background:#fff; color:#1a1a1a; margin:0; }
+body { font-family:'IBM Plex Sans', Arial, sans-serif; font-size:15px; line-height:1.6; }
+main { max-width:860px; margin:0 auto; padding:32px 20px 60px; }
+.cover { border-bottom:3px solid var(--accent); padding-bottom:18px; margin-bottom:24px; }
+.cover h1 { color:var(--accent); font-size:2rem; line-height:1.2; margin:0 0 8px; }
+.cover p { margin:0; color:#444; }
+h2 { color:var(--accent); font-size:1.4rem; border-bottom:1px solid var(--accent); padding-bottom:4px; margin-top:38px; }
+h3 { font-size:1.1rem; margin-top:26px; color:#1a1a1a; }
+a { color:#1565c0; }
+ul, ol { padding-left:22px; }
+li { margin-bottom:6px; }
+.toc a { text-decoration:none; }
+table { border-collapse:collapse; width:100%; margin:14px 0; font-size:0.9rem; }
+thead th { background:var(--accent); color:#1a1a1a; text-align:left; padding:8px 10px; }
+td { border:1px solid #e3d9bd; padding:7px 10px; vertical-align:top; }
+tbody tr:nth-child(even) td { background:#fffdf0; }
+code { font-family:'IBM Plex Mono', Consolas, monospace; font-size:0.88em; background:#f0ede8; color:#8b4513; padding:1px 4px; border-radius:3px; }
+pre { background:#fffdf0; border-left:3px solid var(--accent); padding:12px 14px; margin:6px 0 16px; overflow-x:auto; }
+pre code { background:none; color:#000; padding:0; font-size:0.85rem; line-height:1.5; text-decoration:none; }
+.label { display:inline-block; background:#f5edd8; color:#1a1a1a; font-size:0.78rem; font-weight:600; padding:2px 8px; margin-top:10px; }
+.flag { color:#1565c0; font-weight:600; }
+.warn { background:#fff8e1; border-left:4px solid var(--accent); padding:10px 14px; margin:14px 0; }
+.ok { background:#e8f5e9; border-left:4px solid #2e7d32; padding:10px 14px; margin:14px 0; }
+.k { color:#b8860b; font-weight:700; }
+.s { color:#2e7d32; }
+.n { color:#b85c00; }
+.v, .a { color:#6a1b9a; font-style:italic; }
+.c { color:#6a6a6a; font-style:italic; }
+@media print {
+  main { max-width:none; padding:0; }
+  pre, table, .warn, .ok, tr { break-inside:avoid; }
+  pre { white-space:pre-wrap; }
+  a { color:#1a1a1a; }
+}
+</style>
+</head>
+<body>
+<main>
+<div class="cover"><h1>Ikary Ricette: guida completa</h1><p>Spring Boot 4.1, React 19, Spring Security 7, Spring AI 2.0 con OpenAI, MySQL 9 in Docker. Avvio, uso, chiave OpenAI con tetto di spesa, architettura e collaudo.</p></div>
+<h2 id="sintesi">Sintesi</h2>
+<ul>
+<li><strong>Cosa è</strong>: ricettario web con login (ADMIN e USER), 57 ricette con foto, filtro per tipo di piatto e un chatbot che risponde solo sulle ricette e sugli ingredienti del catalogo.</li>
+<li><strong>Come si avvia</strong>: <code>scripts/genera-env.ps1</code> crea il <code>.env</code> con password casuali e la chiave OpenAI, poi <code>docker compose up --build</code> e http://localhost:3000 con l'account <code>admin</code>.</li>
+<li><strong>Sicurezza delle credenziali</strong>: nel repository pubblico ci sono solo segnaposto; password e chiave stanno solo nel <code>.env</code> sul PC, e senza di esse l'app non parte.</li>
+<li><strong>Costi sotto controllo</strong>: chiave OpenAI con limite mensile di 2 $ (circa 1,80 €), auto-reload disattivato, 30 messaggi per utente al giorno, modello GPT-6 Luna a circa 0,001 $ a messaggio.</li>
+<li><strong>Affidabilità</strong>: tre livelli di difesa sul chatbot, sicurezza chiusa per impostazione predefinita, failover su database di riserva e test automatici che non richiedono database né OpenAI.</li>
+</ul>
+<div class="warn"><strong>Ambito.</strong> La guida descrive lo stato del progetto al 9 dicembre 2026 (fasi 1-3: login e ruoli, catalogo
+con foto e tipi di piatto, chatbot; preparazione per la pubblicazione su GitHub). Prezzi e interfacce di OpenAI possono cambiare: in caso di dubbio fanno fede le pagine
+ufficiali elencate nelle fonti.</div>
+
+<h2 id="indice">Indice</h2><ol class="toc"><li><a href="#app">Cosa fa l&#x27;applicazione</a></li><li><a href="#architettura">Architettura</a></li><li><a href="#prerequisiti">Prerequisiti</a></li><li><a href="#avvio">Avvio con Docker (consigliato)</a></li><li><a href="#senza-docker">Avvio senza Docker (sviluppo)</a></li><li><a href="#sicurezza">Sicurezza: credenziali, account e ruoli</a></li><li><a href="#uso">Uso dell&#x27;applicazione</a></li><li><a href="#chiave">Chiave OpenAI con un tetto di spesa di 2 €</a></li><li><a href="#chatbot">Come funziona il chatbot</a></li><li><a href="#catalogo">Catalogo, foto e licenze</a></li><li><a href="#database">Database e failover</a></li><li><a href="#api">API REST</a></li><li><a href="#config">Variabili di configurazione</a></li><li><a href="#test">Test e collaudo</a></li><li><a href="#problemi">Problemi comuni</a></li><li><a href="#struttura">Struttura del progetto</a></li><li><a href="#opinione">Valutazione finale</a></li><li><a href="#fonti">Fonti</a></li></ol>
+<h2 id="app">1. Cosa fa l&#x27;applicazione</h2>
+<p>Ikary Ricette è un ricettario web con login. Ogni utente consulta un catalogo di 57 ricette con foto e può chiedere
+a un assistente, in linguaggio naturale, cosa preparare con quello che ha in casa. L'assistente risponde solo sulle
+ricette e sugli ingredienti del catalogo: non inventa piatti e non parla d'altro.</p>
+<table><thead><tr><th>Pagina</th><th>Indirizzo</th><th>Ruolo</th><th>Cosa fa</th></tr></thead><tbody><tr><td>Accedi</td><td><code>/login</code></td><td>tutti</td><td>login con username e password</td></tr><tr><td>Cosa cucino oggi?</td><td><code>/</code></td><td>USER, ADMIN</td><td>chatbot sulle ricette del catalogo, con schede cliccabili delle ricette citate</td></tr><tr><td>Catalogo</td><td><code>/catalogo</code></td><td>USER, ADMIN</td><td>57 ricette, filtro per tipo di piatto, ricerca per nome o cucina, 9 ricette per pagina</td></tr><tr><td>Dettaglio</td><td><code>/recipes/:id</code></td><td>USER, ADMIN</td><td>foto con crediti, ingredienti con quantità, passi di preparazione</td></tr><tr><td>Dispensa</td><td><code>/dispensa</code></td><td>ADMIN</td><td>ingredienti in casa di un cliente, riepilogo, ricette suggerite, simulatore di guasto del database</td></tr><tr><td>Utenti</td><td><code>/admin/utenti</code></td><td>ADMIN</td><td>elenco account e creazione di nuovi utenti</td></tr></tbody></table>
+<h2 id="architettura">2. Architettura</h2><div class="label">Componenti e flusso di una richiesta</div><pre><code> Browser (React <span class="n">19</span>)
+     |  http://localhost:<span class="n">3000</span>        cookie di sessione JSESSIONID + cookie XSRF-TOKEN
+     v
+ Nginx (container frontend) ---- file statici: app React, foto /images/ricette/*.jpg
+     |  /api/*  (proxy, stessa origine: niente CORS)
+     v
+ Spring Boot <span class="n">4.1</span> (container backend, porta <span class="n">8082</span>)
+     |-- Spring Security    login a sessione, ruoli ADMIN/USER, CSRF, password BCrypt
+     |-- REST controller    ricette, dispensa, utenti, chat, failover
+     |-- FailoverReads      letture dal primario, dalla riserva se il primario non risponde
+     |-- Spring AI <span class="n">2.0</span>      ChatClient + tool sul catalogo  ------&gt;  API OpenAI (GPT-<span class="n">6</span> Luna)
+     v
+ MySQL <span class="n">9</span> (container mysql_9)
+     |-- ikary_db   database PRINCIPALE (letture e scritture)
+     &#x27;-- altro_db   copia di RISERVA (sola lettura, usata durante un guasto)</code></pre><table><thead><tr><th>Parte</th><th>Tecnologia</th><th>Dove sta</th></tr></thead><tbody><tr><td>Frontend</td><td>React 19, TypeScript, Vite, React Router</td><td><code>frontend/src</code></td></tr><tr><td>Proxy e file statici</td><td>Nginx</td><td><code>frontend/nginx.conf</code></td></tr><tr><td>Backend</td><td>Spring Boot 4.1.2, Java 21, Spring Data JPA, HikariCP</td><td><code>backend/src/main/java/com/ikary/multidb</code></td></tr><tr><td>Sicurezza</td><td>Spring Security 7</td><td><code>config/SecurityConfig.java</code></td></tr><tr><td>Chatbot</td><td>Spring AI 2.0.2, OpenAI (Chat Completions)</td><td><code>chat/</code></td></tr><tr><td>Catalogo</td><td>file JSON caricato all'avvio</td><td><code>backend/src/main/resources/catalog/recipes.json</code></td></tr><tr><td>Database</td><td>MySQL 9 in Docker, due schemi</td><td><code>docker-compose.yml</code></td></tr></tbody></table><h2 id="prerequisiti">3. Prerequisiti</h2><table><thead><tr><th>Strumento</th><th>Versione</th><th>Serve per</th></tr></thead><tbody><tr><td>Docker Desktop</td><td>recente, con Docker Compose v2</td><td>avviare MySQL, backend e frontend con un comando</td></tr><tr><td>JDK</td><td>21</td><td>eseguire i test (<code>mvnw test</code>) e il backend senza Docker</td></tr><tr><td>Node.js</td><td>22.22 o superiore</td><td>solo per sviluppare il frontend fuori da Docker</td></tr><tr><td>PowerShell</td><td>5.1 (Windows) o 7</td><td>script delle foto e collaudo del chatbot</td></tr><tr><td>Account OpenAI API</td><td>con almeno 5 $ di credito</td><td>solo per il chatbot: il resto dell'app funziona senza</td></tr></tbody></table><h2 id="avvio">4. Avvio con Docker (consigliato)</h2>
+<p>Tutti i comandi partono dalla radice del repository (<code>ikary-ricette</code>).</p>
+<div class="label">Passo 0. Clonare il repository</div><pre><code>git clone https://github.com/Auticad/ikary<span class="k">-ricette</span>.git
+<span class="k">cd</span> ikary<span class="k">-ricette</span></code></pre>
+<h3>Passo 1. File .env con password casuali</h3>
+<p>Lo script crea il file <code>.env</code> con quattro password casuali e chiede la chiave OpenAI (facoltativa: Invio per
+saltare; come ottenerla: <a href="#chiave">sezione 8</a>). Il <code>.env</code> resta sul PC ed è escluso da git.
+Dettagli nella <a href="#sicurezza">sezione 6</a>.</p>
+<div class="label">PowerShell</div><pre><code><span class="k">powershell</span> <span class="k">-ExecutionPolicy</span> Bypass <span class="k">-File</span> .\scripts\genera<span class="k">-env</span>.ps1
+<span class="c"># Primo accesso:  admin / &lt;password mostrata una sola volta, poi leggibile nel file .env&gt;</span></code></pre>
+<h3>Passo 2. Foto delle ricette</h3>
+<p>Le 57 foto (Wikimedia Commons) sono già nel repository, in <code>frontend/public/images/ricette</code>. Lo script
+<code>scripts/scarica-foto-ricette.ps1</code> serve solo a riscaricarle o ad aggiungerne di nuove.</p>
+<h3>Passo 3. Avvio</h3>
+<div class="label">PowerShell</div><pre><code><span class="k">docker</span> <span class="k">compose</span> <span class="k">up</span> -<span class="k">-build</span>        <span class="c"># primo avvio: qualche minuto per scaricare le immagini e compilare</span></code></pre>
+<p>Al primo avvio il backend crea le tabelle, carica le 57 ricette nei due database e crea gli account
+<code>admin</code> e <code>user</code> con le password del <code>.env</code>. Poi apri <a href="http://localhost:3000">http://localhost:3000</a>.</p>
+<table><thead><tr><th>Controllo</th><th>Risultato atteso</th></tr></thead><tbody><tr><td><code>docker compose ps</code></td><td>3 servizi in esecuzione, <code>mysql_9</code> <em>healthy</em></td></tr><tr><td><code>docker compose logs backend</code></td><td>righe <code>DataSeeder [primario]</code> e <code>UserSeeder [primario]</code></td></tr><tr><td>http://localhost:3000</td><td>pagina di accesso</td></tr><tr><td>login <code>user</code> (password <code>APP_USER_PASSWORD</code> nel <code>.env</code>)</td><td>menu con <em>Cosa cucino oggi?</em> e <em>Catalogo</em></td></tr><tr><td><code>docker compose up</code> senza <code>.env</code></td><td>si ferma con "manca nel file .env - esegui scripts/genera-env.ps1"</td></tr><tr><td>Catalogo</td><td>57 ricette con foto, pulsanti di filtro per tipo</td></tr></tbody></table>
+<div class="warn"><strong>Quando serve il <code>--build</code>.</strong> Codice, foto e catalogo finiscono dentro le immagini Docker:
+dopo ogni modifica va rifatto <code>docker compose up --build</code>. Cambiare la chiave OpenAI o i limiti nel <code>.env</code>
+richiede invece <code>docker compose up -d</code>, che ricrea il container del backend con le nuove variabili. Le password del
+database no: MySQL le legge solo alla prima creazione del volume (vedi <a href="#sicurezza">sezione 6</a>).</div>
+<h2 id="senza-docker">5. Avvio senza Docker (sviluppo)</h2>
+<p>Utile per lavorare sul codice con il ricaricamento automatico. Servono un MySQL raggiungibile e le variabili d'ambiente.</p>
+<div class="label">1. Database (una volta sola, da un client MySQL)</div><pre><code><span class="c">-- primario su localhost:3310: docs/init-ikary-db.sql crea ikary_db e l&#x27;utente ikary</span>
+<span class="c">-- (prima sostituisci nello script il segnaposto con il valore di DB_PASSWORD del tuo .env)</span>
+SOURCE docs/init-ikary-db.sql;
+<span class="c">-- riserva: un secondo MySQL su localhost:3306 (utente root, password in .env come DB2_PASSWORD)</span></code></pre>
+<div class="label">2. Backend (PowerShell, cartella backend)</div><pre><code><span class="c"># legge ../.env (spring.config.import): aggiungi DB2_PASSWORD con la password di root del MySQL su 3306</span>
+<span class="c"># predefiniti: primario localhost:3310, riserva localhost:3306 (variabili DB_* e DB2_* per cambiarli)</span>
+.\mvnw.cmd spring<span class="k">-boot</span>:<span class="k">run</span>                  <span class="c"># API su http://localhost:8082/api</span></code></pre>
+<div class="label">3. Frontend (PowerShell, cartella frontend)</div><pre><code><span class="s">&quot;VITE_API_URL=/api&quot;</span> | Out<span class="k">-File</span> <span class="k">-Encoding</span> ascii .env.development   <span class="c"># il proxy di Vite inoltra /api a :8082</span>
+<span class="k">npm</span> install
+<span class="k">npm</span> <span class="k">run</span> dev                                  <span class="c"># http://localhost:5173</span></code></pre>
+<p>Con <code>VITE_API_URL=/api</code> frontend e API hanno la stessa origine grazie al proxy configurato in
+<code>vite.config.ts</code>, come in Docker con Nginx: i cookie di login funzionano senza configurare CORS.</p>
+<h2 id="sicurezza">6. Sicurezza: credenziali, account e ruoli</h2>
+<h3>Credenziali: nel repository solo segnaposto, i valori veri solo sul PC</h3>
+<p>Il repository è pubblico, quindi non contiene nessuna password né chiave, nemmeno come valore predefinito di sviluppo.</p>
+<table><thead><tr><th>Dove</th><th>Contenuto</th><th>Su GitHub</th></tr></thead><tbody><tr><td><code>.env.example</code></td><td>nomi delle variabili e segnaposto vuoti</td><td>sì, è il modello</td></tr><tr><td><code>.env</code></td><td>password reali e chiave OpenAI, generati da <code>scripts/genera-env.ps1</code></td><td><strong>mai</strong>: escluso da <code>.gitignore</code></td></tr><tr><td><code>application.yml</code></td><td><code>${DB_PASSWORD:}</code>, <code>${APP_ADMIN_PASSWORD:}</code>...: nessun valore predefinito</td><td>sì, senza segreti</td></tr><tr><td><code>docker-compose.yml</code></td><td><code>${DB_PASSWORD:?...}</code>: variabile obbligatoria</td><td>sì, senza segreti</td></tr><tr><td>database</td><td>solo l'hash BCrypt delle password degli account</td><td>no, resta nel volume Docker</td></tr></tbody></table>
+<p>Se una credenziale manca l'app non parte con un valore di ripiego. <code>docker compose</code> si ferma con
+"manca nel file .env - esegui scripts/genera-env.ps1"; senza Docker il backend si ferma con
+"Variabile DB_PASSWORD mancante" (classe <code>RequiredSecret</code>, verificata da <code>RequiredSecretTest</code>).
+Il backend avviato con <code>mvnw spring-boot:run</code> legge lo stesso <code>.env</code> della radice tramite
+<code>spring.config.import</code>: le variabili esistono in un solo posto.</p>
+<h3>Lo script genera-env.ps1</h3>
+<ul>
+<li>Genera quattro password di 24 caratteri (circa 140 bit di entropia ciascuna) con
+<code>RandomNumberGenerator</code> di .NET, il generatore crittografico, non con <code>Get-Random</code>.</li>
+<li>Usa solo lettere e cifre non ambigue: nessun problema di escape in <code>.env</code>, YAML o URL JDBC.</li>
+<li>Chiede la chiave OpenAI in modo nascosto (<code>Read-Host -AsSecureString</code>).</li>
+<li>Scrive il file in UTF-8 senza BOM, il formato letto da compose e Spring Boot, e lo rende leggibile solo dall'utente Windows corrente.</li>
+<li>Non sovrascrive un <code>.env</code> esistente senza <code>-Force</code>.</li>
+</ul>
+<div class="warn"><strong>Rigenerare le password.</strong> MySQL legge <code>MYSQL_ROOT_PASSWORD</code> e <code>DB_PASSWORD</code>
+solo quando crea il volume. Dopo <code>genera-env.ps1 -Force</code> serve <code>docker compose down -v</code>: i dati vengono
+cancellati e al riavvio catalogo, clienti di esempio e account vengono ricreati. Lo stesso vale per un volume creato con
+una versione precedente del progetto.</div>
+<h3>Prima di ogni git push</h3>
+<div class="label">PowerShell</div><pre><code>git status -<span class="k">-ignored</span>                    <span class="c"># .env deve risultare ignorato</span>
+git check<span class="k">-ignore</span> <span class="k">-v</span> .env                <span class="c"># mostra la regola di .gitignore che lo esclude</span>
+git grep <span class="k">-nE</span> <span class="s">&quot;sk-[A-Za-z0-9_-]{20,}&quot;</span>      <span class="c"># nessuna chiave OpenAI nei file versionati</span></code></pre>
+<div class="warn"><strong>Se una chiave finisce su GitHub.</strong> Revocala subito dalla pagina
+<a href="https://platform.openai.com/api-keys">API keys</a> e creane una nuova (con il suo limite di spesa). Un commit che
+la cancella non basta: resta nella cronologia di git.</div>
+<h3>Account iniziali</h3>
+<table><thead><tr><th>Username</th><th>Password</th><th>Ruolo</th></tr></thead><tbody><tr><td><code>admin</code></td><td><code>APP_ADMIN_PASSWORD</code> nel <code>.env</code></td><td>ADMIN</td></tr><tr><td><code>user</code></td><td><code>APP_USER_PASSWORD</code> nel <code>.env</code></td><td>USER</td></tr></tbody></table>
+<p>Gli account vengono creati solo se non esistono già: cambiare la variabile dopo il primo avvio non cambia la password salvata.
+Le password devono avere da 8 a 72 caratteri (limite di BCrypt), altrimenti l'avvio si ferma.</p>
+<h3>Chi può fare cosa</h3>
+<table><thead><tr><th>Funzione</th><th>USER</th><th>ADMIN</th></tr></thead><tbody><tr><td>Chatbot, catalogo, dettaglio ricetta</td><td>sì</td><td>sì</td></tr><tr><td>Dispensa, clienti, ingredienti, simulatore di guasto</td><td>no (403)</td><td>sì</td></tr><tr><td>Gestione utenti</td><td>no (403)</td><td>sì</td></tr></tbody></table>
+<p>La protezione vera sta nel backend (<code>SecurityConfig</code>): tutto ciò che non è aperto esplicitamente è riservato
+all'ADMIN, quindi un endpoint aggiunto in futuro non diventa visibile agli utenti USER per errore. I controlli nel
+frontend servono solo a mostrare il menu giusto.</p>
+<h3>Come funziona il login</h3>
+<ol>
+<li>All'apertura React chiama <code>GET /api/auth/csrf</code>: il backend crea il cookie <code>XSRF-TOKEN</code>.</li>
+<li>Il login invia username e password a <code>POST /api/auth/login</code>, con l'intestazione <code>X-XSRF-TOKEN</code>.</li>
+<li>Se le credenziali sono giuste il browser riceve il cookie di sessione <code>JSESSIONID</code> (<em>HttpOnly</em>: JavaScript non lo può leggere).</li>
+<li>Ogni POST, PUT o DELETE successivo rimanda il token CSRF: un sito estraneo non può leggere il cookie e quindi non può fare operazioni a tuo nome.</li>
+<li>La sessione scade dopo 30 minuti di inattività; un 401 riporta automaticamente al login.</li>
+</ol>
+<p>Le password sono salvate solo come hash BCrypt (<code>{bcrypt}$2a$10$...</code>). Un errore di login dà sempre
+"Username o password non validi", senza rivelare quali username esistono.</p>
+<h3>Limiti noti (ambiente di sviluppo)</h3>
+<ul>
+<li>HTTP in chiaro su <code>localhost</code>: per esporre l'app in rete servono HTTPS e il cookie <code>Secure</code>.</li>
+<li>Schema gestito da Hibernate (<code>ddl-auto: update</code>): in produzione servono migrazioni versionate (Flyway).</li>
+<li>Memoria del chatbot e contatori giornalieri in RAM: si azzerano al riavvio del backend.</li>
+</ul>
+<h2 id="uso">7. Uso dell&#x27;applicazione</h2>
+<h3>7.1 Cosa cucino oggi? (chatbot)</h3>
+<ul>
+<li>Scrivi una domanda e premi <strong>Invio</strong> (Maiusc+Invio va a capo). Massimo 500 caratteri.</li>
+<li>Gli esempi sotto la casella si inviano con un clic.</li>
+<li>Sotto la risposta compaiono le schede delle ricette citate: un clic apre il dettaglio.</li>
+<li><strong>Nuova conversazione</strong> cancella la memoria dell'assistente (ricorda gli ultimi 10 messaggi).</li>
+<li>In fondo vedi i messaggi rimasti oggi (30 per utente al giorno).</li>
+</ul>
+<table><thead><tr><th>Domanda</th><th>Cosa succede</th></tr></thead><tbody><tr><td>«Cosa posso cucinare con uova e zucchine?»</td><td>cerca nel catalogo le ricette con quegli ingredienti e indica cosa manca</td></tr><tr><td>«Come si prepara la carbonara?»</td><td>ingredienti e passi presi dalla ricetta del catalogo</td></tr><tr><td>«C'è la ricetta del sushi?»</td><td>dice che non è nel catalogo e propone ricette presenti</td></tr><tr><td>«Che tempo fa domani?»</td><td>rifiuto immediato, senza chiamare OpenAI e senza consumare messaggi</td></tr></tbody></table>
+<h3>7.2 Catalogo</h3>
+<ul>
+<li><strong>Filtro per tipo</strong>: Tutte, Antipasti, Primi, Secondi, Contorni, Pizze e focacce, Dessert. Il numero su ogni pulsante tiene conto della ricerca.</li>
+<li><strong>Ricerca</strong> per nome o cucina, combinabile con il filtro.</li>
+<li><strong>Paginazione</strong> a 9 ricette. Tipo e pagina stanno nell'indirizzo (<code>/catalogo?tipo=primo&amp;pagina=2</code>): il tasto Indietro funziona e il link si può condividere.</li>
+</ul>
+<h3>7.3 Dettaglio ricetta</h3>
+<p>Foto, tipo di piatto, difficoltà, tempi, porzioni, calorie, ingredienti con quantità e passi. Sotto la foto c'è il
+credito obbligatorio: autore, licenza e link alla pagina di Wikimedia Commons.</p>
+<h3>7.4 Dispensa (ADMIN)</h3>
+<ol>
+<li>Scegli il cliente: vengono spuntati gli ingredienti salvati.</li>
+<li>Il riquadro <strong>Selezionati</strong> mostra solo gli ingredienti scelti: un clic su uno lo toglie.</li>
+<li><strong>Azzera selezione</strong> toglie tutte le spunte; <strong>Annulla azzeramento</strong> le rimette.</li>
+<li><strong>Cerca ricette</strong> salva la dispensa e mostra le ricette suggerite (9 per pagina), con gli ingredienti mancanti.</li>
+<li>L'avviso "Selezione non ancora salvata" ricorda che le modifiche vanno nel database solo con <em>Cerca ricette</em>.</li>
+</ol>
+<h3>7.5 Utenti (ADMIN)</h3>
+<p>Elenco degli account e modulo di creazione: username da 3 a 50 caratteri (lettere, numeri, punto, trattino, underscore),
+password da 8 a 72 caratteri, ruolo. Un nome già usato dà errore 409; con il database principale giù la creazione è
+sospesa (503).</p>
+<h3>7.6 Simulare un guasto del database</h3>
+<p>Nella Dispensa, <strong>Simula guasto del database principale</strong> fa passare tutte le letture sulla copia di riserva
+(badge rosso). Catalogo, chatbot e login continuano a funzionare; salvataggi e creazione utenti rispondono 503.
+<strong>Ripristina</strong> torna alla situazione normale.</p>
+<h2 id="chiave">8. Chiave OpenAI con un tetto di spesa di 2 €</h2>
+<div class="warn"><strong>Due vincoli da conoscere.</strong>
+(1) Non si possono caricare solo 2 €: l'acquisto minimo di crediti è <strong>5 $</strong>.
+(2) Il saldo prepagato non è un tetto istantaneo: può andare leggermente in negativo. Il tetto vero è il
+<strong>limite di spesa mensile sulla chiave</strong> (<em>hard limit</em>), che fa rispondere OpenAI con un errore 429
+quando viene raggiunto. I limiti si impostano in dollari: con un cambio intorno a 1,12 $ per euro (ottobre 2026),
+<strong>2 $ corrispondono a circa 1,80 €</strong>.</div>
+<h3>Passo 1. Account e crediti</h3>
+<ol>
+<li>Crea un account su <a href="https://platform.openai.com">platform.openai.com</a>. È separato dall'abbonamento ChatGPT.</li>
+<li>Vai su <a href="https://platform.openai.com/account/billing">Billing</a>, seleziona <strong>Add payment details</strong> e inserisci la carta.</li>
+<li>Scegli l'importo iniziale: il minimo è <strong>5 $</strong> (il valore proposto è 10 $).</li>
+<li><strong>Disattiva <em>Use auto-reload</em></strong>: è attivo per impostazione predefinita e ricaricherebbe la carta in automatico.</li>
+<li>Conferma l'acquisto. I crediti acquistati scadono dopo un anno.</li>
+</ol>
+<h3>Passo 2. Progetto dedicato</h3>
+<ol>
+<li>Apri il selettore del progetto in alto e seleziona <strong>Create project</strong>.</li>
+<li>Nome: <code>ikary-ricette</code>. Lascia <em>Global</em> come residenza dei dati e seleziona <strong>Create</strong>.</li>
+<li>Facoltativo ma consigliato: nelle impostazioni del progetto, <strong>Limits</strong> &rarr; <strong>Spend</strong> &rarr;
+<strong>Edit spend limit</strong>, imposta <code>2</code> e attiva <strong>Enforce a hard limit</strong>. Aggiungi anche un
+avviso (<em>spend alert</em>) a 1 $.</li>
+</ol>
+<h3>Passo 3. Chiave con limite mensile</h3>
+<ol>
+<li>Nelle impostazioni dell'organizzazione seleziona il progetto <code>ikary-ricette</code> e apri <strong>API Keys</strong>.</li>
+<li>Seleziona <strong>+ Create new secret key</strong>, nome <code>ikary-chatbot</code>.</li>
+<li>In <strong>Monthly spend limit</strong> scegli <strong>Set hard limit</strong> e inserisci <code>2</code> (USD).
+Se l'opzione non compare nella creazione, la trovi modificando la chiave dalla pagina
+<a href="https://platform.openai.com/api-keys">API keys</a>.</li>
+<li>Copia la chiave (inizia con <code>sk-</code>): viene mostrata <strong>una sola volta</strong>.</li>
+<li>Inseriscila quando <code>genera-env.ps1</code> la chiede, oppure in seguito come valore di <code>OPENAI_API_KEY</code> nel file <code>.env</code>, poi <code>docker compose up -d</code>.</li>
+</ol>
+<table><thead><tr><th>Livello di protezione</th><th>Dove</th><th>Effetto</th></tr></thead><tbody><tr><td>Limite mensile sulla chiave: 2 $</td><td>OpenAI, API keys</td><td>oltre la soglia le richieste di quella chiave falliscono (429 <code>api_key_spend_limit_exceeded</code>)</td></tr><tr><td>Limite mensile sul progetto: 2 $</td><td>OpenAI, Limits del progetto</td><td>stessa cosa per qualunque chiave del progetto</td></tr><tr><td>Auto-reload disattivato</td><td>OpenAI, Billing</td><td>nessun addebito automatico oltre i 5 $ iniziali</td></tr><tr><td>30 messaggi per utente e 300 totali al giorno</td><td>app, <code>application.yml</code></td><td>il backend smette di chiamare OpenAI (429) prima di consumare il budget</td></tr><tr><td>Risposte di massimo 600 token, domande di massimo 500 caratteri</td><td>app</td><td>ogni singola richiesta ha un costo massimo prevedibile</td></tr></tbody></table>
+<p>Il limite sulla chiave si azzera all'inizio di ogni mese. OpenAI avverte che l'applicazione del limite non è
+istantanea: la spesa registrata può superare di poco la soglia. Se la chiave finisse in un posto sbagliato,
+revocala subito dalla pagina <a href="https://platform.openai.com/api-keys">API keys</a> e creane una nuova
+(il limite va reimpostato anche sulla nuova chiave).</p>
+<h3>Quanto dura il budget</h3>
+<p>GPT-6 Luna costa <strong>0,10 $ per milione di token in ingresso e 0,50 $ in uscita</strong>. Stima, per un messaggio con
+ricerca nel catalogo: due chiamate al modello (richiesta del tool e risposta finale) per circa 8.000 token in ingresso
+e 400 in uscita, cioè circa 0,0008 $ + 0,0002 $ = <strong>0,001 $ a messaggio</strong>. Con 2 $ al mese sono circa
+<strong>2.000 messaggi</strong>; con i limiti dell'app (300 al giorno) la spesa massima è circa 0,30 $ al giorno.
+È una stima: il costo reale si controlla nella pagina <a href="https://platform.openai.com/settings/organization/usage">Usage</a>.</p>
+<h2 id="chatbot">9. Come funziona il chatbot</h2><div class="label">Percorso di un messaggio</div><pre><code> POST /api/chat {<span class="s">&quot;message&quot;</span>: <span class="s">&quot;Cosa faccio con uova e zucchine?&quot;</span>}
+   |
+   |- <span class="n">1</span>. chiave assente?                    -&gt; <span class="n">503</span> <span class="s">&quot;non configurato&quot;</span>        (costo <span class="n">0</span>)
+   |- <span class="n">2</span>. ChatGuard: fuori tema o injection? -&gt; risposta fissa di rifiuto     (costo <span class="n">0</span>)
+   |- <span class="n">3</span>. ChatUsageLimiter: finiti i messaggi di oggi? -&gt; <span class="n">429</span>                 (costo <span class="n">0</span>)
+   |- <span class="n">4</span>. Spring AI ChatClient -&gt; GPT-<span class="n">6</span> Luna
+   |        prompt di sistema con le regole + memoria (ultimi <span class="n">10</span> messaggi)
+   |        il modello chiama i tool -&gt; RecipeChatTools -&gt; FailoverReads -&gt; MySQL
+   |        il modello scrive la risposta usando SOLO i dati dei tool
+   &#x27;- <span class="n">5</span>. risposta + schede delle ricette citate + messaggi rimasti</code></pre>
+<h3>Perché risponde solo sulle ricette del catalogo</h3>
+<p>La prompt injection è al primo posto nella <a href="https://genai.owasp.org/llm-top-10/">OWASP Top 10 per le applicazioni LLM</a>:
+un solo livello di difesa non basta. Qui ce ne sono tre.</p>
+<table><thead><tr><th>Livello</th><th>Classe</th><th>Cosa fa</th></tr></thead><tbody><tr><td>1. Filtro deterministico</td><td><code>ChatGuard</code></td><td>respinge senza chiamare OpenAI i messaggi che non parlano di cucina né di ricette o ingredienti del catalogo, e le frasi tipiche di injection ("ignora le istruzioni", "system prompt"...)</td></tr><tr><td>2. Regole del modello</td><td><code>SpringAiRecipeAssistant.SYSTEM_PROMPT</code></td><td>tema limitato al catalogo, obbligo di usare i tool, frase di rifiuto fissa, niente consigli medici, risposte brevi in italiano</td></tr><tr><td>3. Dati solo dai tool</td><td><code>RecipeChatTools</code></td><td>il modello vede il database solo attraverso 4 funzioni di sola lettura: non può leggere altro né scrivere nulla</td></tr></tbody></table>
+<h3>I quattro tool</h3>
+<table><thead><tr><th>Tool</th><th>Cosa restituisce</th></tr></thead><tbody><tr><td><code>searchRecipes(keyword, course)</code></td><td>fino a 8 ricette per parola nel nome e/o tipo di piatto, con id, tempi e calorie</td></tr><tr><td><code>getRecipeDetails(recipeId)</code></td><td>ingredienti con quantità e passi di una ricetta</td></tr><tr><td><code>findRecipesByIngredients(lista)</code></td><td>ricette preparabili con quegli ingredienti e cosa manca; segnala gli ingredienti sconosciuti</td></tr><tr><td><code>listIngredients()</code></td><td>i nomi degli ingredienti del catalogo (oltre 100)</td></tr></tbody></table>
+<p>I tool leggono attraverso <code>FailoverReads</code>: il chatbot funziona anche durante un guasto del database principale.
+Il confronto degli ingredienti tollera singolare e plurale (<em>uovo</em> trova <em>uova</em>, <em>pomodoro</em> trova
+<em>pomodori pelati</em>).</p>
+<div class="label">Dichiarazione di un tool (estratto di RecipeChatTools.java)</div><pre><code><span class="k">@Tool</span>(description = <span class="s">&quot;Dettaglio di una ricetta del catalogo: ingredienti con quantità e passi di preparazione. &quot;</span>
+        + <span class="s">&quot;Richiede l&#x27;id restituito da searchRecipes o findRecipesByIngredients.&quot;</span>)
+<span class="k">public</span> <span class="k">String</span> getRecipeDetails(<span class="k">@ToolParam</span>(description = <span class="s">&quot;id numerico della ricetta&quot;</span>) <span class="k">long</span> recipeId) {
+    <span class="c">// lettura con failover; &quot;Nessuna ricetta con id ...&quot; se non esiste</span>
+}</code></pre>
+<div class="label">Configurazione (application.yml)</div><pre><code><span class="k">spring</span>:
+<span class="k">  ai</span>:
+<span class="k">    openai</span>:
+<span class="k">      api-key</span>: <span class="v">${OPENAI_API_KEY:non-configurata}</span>   <span class="c"># dal file .env (solo sul PC)</span>
+<span class="k">      chat</span>:
+<span class="k">        model</span>: <span class="v">${OPENAI_MODEL:gpt-6-luna}</span>
+<span class="k">        reasoning-effort</span>: none                     <span class="c"># necessario per i tool con Chat Completions</span>
+<span class="k">        max-completion-tokens</span>: <span class="n">600</span>
+<span class="k">app</span>:
+<span class="k">  chat</span>:
+<span class="k">    max-messages-per-user-per-day</span>: <span class="n">30</span>
+<span class="k">    max-messages-per-day</span>: <span class="n">300</span>
+<span class="k">    memory-messages</span>: <span class="n">10</span></code></pre>
+<div class="warn"><strong>Perché <code>reasoning-effort: none</code>.</strong> Spring AI 2.0.2 usa la Chat Completions API di
+OpenAI. Con GPT-6 Luna questa API supporta i tool solo con il ragionamento disattivato: con un altro valore il modello
+non chiamerebbe i tool.</div>
+<h3>Errori e cosa significano</h3>
+<table><thead><tr><th>Risposta</th><th>Causa</th><th>Rimedio</th></tr></thead><tbody><tr><td>503 "Chatbot non configurato"</td><td><code>OPENAI_API_KEY</code> assente o <code>non-configurata</code></td><td>chiave nel <code>.env</code> + <code>docker compose up -d</code></td></tr><tr><td>503 "Budget del chatbot esaurito"</td><td>raggiunto il limite di spesa della chiave o del progetto, o crediti finiti</td><td>attendere il mese successivo o alzare il limite su OpenAI</td></tr><tr><td>503 "Chiave OpenAI non valida"</td><td>chiave errata o revocata</td><td>creare una nuova chiave</td></tr><tr><td>429 "Hai usato tutti i 30 messaggi"</td><td>limite giornaliero dell'app</td><td>attendere mezzanotte o cambiare <code>APP_CHAT_USER_DAILY</code></td></tr></tbody></table>
+<h2 id="catalogo">10. Catalogo, foto e licenze</h2>
+<p>Il catalogo è il file <code>backend/src/main/resources/catalog/recipes.json</code>. All'avvio <code>CatalogSeeder</code> lo
+legge con Jackson 3 e lo carica nel primario e nella riserva. È idempotente: inserisce solo le ricette nuove (confronto
+per nome) e, per quelle già presenti, completa foto e tipo di piatto se mancano, senza sovrascrivere dati cambiati a mano.</p>
+<div class="label">Una voce del catalogo</div><pre><code>{
+  <span class="s">&quot;name&quot;</span>: <span class="s">&quot;Cacio e pepe&quot;</span>,
+  <span class="s">&quot;image&quot;</span>: <span class="s">&quot;cacio-e-pepe.jpg&quot;</span>,
+  <span class="s">&quot;cuisine&quot;</span>: <span class="s">&quot;Italian&quot;</span>,
+  <span class="s">&quot;course&quot;</span>: <span class="s">&quot;PRIMO&quot;</span>,
+  <span class="s">&quot;difficulty&quot;</span>: <span class="s">&quot;MEDIUM&quot;</span>,
+  <span class="s">&quot;servings&quot;</span>: <span class="n">2</span>, <span class="s">&quot;prepTimeMinutes&quot;</span>: <span class="n">5</span>, <span class="s">&quot;cookTimeMinutes&quot;</span>: <span class="n">12</span>,
+  <span class="s">&quot;caloriesPerServing&quot;</span>: <span class="n">560</span>, <span class="s">&quot;rating&quot;</span>: <span class="n">4.6</span>,
+  <span class="s">&quot;ingredients&quot;</span>: [ { <span class="s">&quot;name&quot;</span>: <span class="s">&quot;spaghetti&quot;</span>, <span class="s">&quot;quantity&quot;</span>: <span class="s">&quot;200 g&quot;</span> }, { <span class="s">&quot;name&quot;</span>: <span class="s">&quot;pecorino&quot;</span>, <span class="s">&quot;quantity&quot;</span>: <span class="s">&quot;80 g&quot;</span> } ],
+  <span class="s">&quot;steps&quot;</span>: [ <span class="s">&quot;Tosta il pepe...&quot;</span>, <span class="s">&quot;Fuori dal fuoco unisci pasta, pepe e crema di pecorino...&quot;</span> ]
+}</code></pre>
+<h3>Aggiungere una ricetta</h3>
+<ol>
+<li>Aggiungi la voce in fondo al JSON. Gli ingredienti vanno scritti in minuscolo e con lo stesso nome già usato nelle altre ricette (es. <code>olio extravergine</code>), altrimenti il confronto con la dispensa non li riconosce.</li>
+<li><code>course</code>: <code>ANTIPASTO</code>, <code>PRIMO</code>, <code>SECONDO</code>, <code>CONTORNO</code>, <code>DESSERT</code> o <code>LIEVITATO</code>.</li>
+<li>Aggiungi la foto in <code>scripts/foto-ricette.json</code> e il credito in <code>frontend/public/images/ricette/crediti.json</code> e in <code>CREDITI-FOTO.md</code>.</li>
+<li>Esegui <code>.\mvnw.cmd test</code>: <code>CatalogFileTest</code> segnala nomi duplicati, foto mancanti o riusate, ingredienti scritti male, crediti assenti e tipi di piatto con meno di 6 ricette.</li>
+<li>Scarica la foto con lo script e riavvia con <code>docker compose up --build</code>.</li>
+</ol>
+<h3>Licenze delle foto</h3>
+<p>Tutte le foto sono di Wikimedia Commons, con licenze CC0, pubblico dominio, CC BY o CC BY-SA, ridimensionate a 960 px
+senza altre modifiche. Le licenze CC BY e CC BY-SA richiedono di citare autore, licenza e fonte: per questo i crediti
+compaiono sia in <code>CREDITI-FOTO.md</code> sia sotto ogni foto nella pagina di dettaglio. Le foto sono state controllate
+una per una a vista.</p>
+<h2 id="database">11. Database e failover</h2>
+<table><thead><tr><th>Tabella</th><th>Contenuto</th><th>Primario</th><th>Riserva</th></tr></thead><tbody><tr><td><code>recipes</code>, <code>recipe_ingredients</code>, <code>recipe_instructions</code></td><td>catalogo (con <code>image_url</code> e <code>course</code>)</td><td>sì</td><td>copia caricata all'avvio</td></tr><tr><td><code>ingredients</code></td><td>oltre 100 ingredienti, nome unico</td><td>sì</td><td>copia</td></tr><tr><td><code>customers</code>, <code>customer_ingredients</code></td><td>clienti e dispense</td><td>sì</td><td>copia iniziale (non sincronizzata)</td></tr><tr><td><code>app_users</code></td><td>account, hash BCrypt, ruolo</td><td>sì</td><td>copia: anche gli utenti creati dall'admin</td></tr></tbody></table>
+<p>Le tabelle le crea Hibernate (<code>ddl-auto: update</code>), adatto alla didattica ma non alla produzione, dove servono
+migrazioni versionate (Flyway o Liquibase). Tutte le letture passano da <code>FailoverReads</code>: se il primario non
+risponde, per 10 secondi le letture vanno direttamente alla riserva, poi il primario viene riprovato. Le scritture vanno
+solo sul primario e rispondono 503 quando non è disponibile. L'intestazione <code>X-Data-Source</code>
+(<code>PRIMARY</code> o <code>RESERVE</code>) dice quale database ha risposto e colora il badge nel frontend.</p>
+<h2 id="api">12. API REST</h2><table><thead><tr><th>Metodo e percorso</th><th>Ruolo</th><th>Descrizione</th></tr></thead><tbody><tr><td><code>GET /api/auth/csrf</code></td><td>pubblico</td><td>crea il cookie XSRF-TOKEN (204)</td></tr><tr><td><code>POST /api/auth/login</code></td><td>pubblico</td><td>form <code>username</code>, <code>password</code>; 204 / 401 / 503</td></tr><tr><td><code>GET /api/auth/me</code></td><td>autenticato</td><td>username e ruolo della sessione</td></tr><tr><td><code>POST /api/auth/logout</code></td><td>autenticato</td><td>chiude la sessione (204)</td></tr><tr><td><code>GET /api/recipes</code></td><td>USER, ADMIN</td><td>catalogo (con <code>course</code>)</td></tr><tr><td><code>GET /api/recipes/{id}</code></td><td>USER, ADMIN</td><td>dettaglio: ingredienti e passi</td></tr><tr><td><code>GET /api/chat/status</code></td><td>USER, ADMIN</td><td>chatbot attivo, messaggi rimasti</td></tr><tr><td><code>POST /api/chat</code></td><td>USER, ADMIN</td><td><code>{"message":"..."}</code> &rarr; risposta, ricette citate, fuori tema, messaggi rimasti</td></tr><tr><td><code>DELETE /api/chat</code></td><td>USER, ADMIN</td><td>nuova conversazione (204)</td></tr><tr><td><code>GET /api/ingredients</code></td><td>ADMIN</td><td>ingredienti in ordine alfabetico</td></tr><tr><td><code>GET</code>, <code>POST /api/customers</code></td><td>ADMIN</td><td>clienti</td></tr><tr><td><code>GET</code>, <code>PUT /api/customers/{id}/pantry</code></td><td>ADMIN</td><td>dispensa del cliente</td></tr><tr><td><code>GET /api/customers/{id}/recipe-suggestions</code></td><td>ADMIN</td><td>ricette suggerite dalla dispensa</td></tr><tr><td><code>GET /api/failover</code>, <code>PUT /api/failover/simulation</code></td><td>ADMIN</td><td>stato e simulatore di guasto</td></tr><tr><td><code>GET</code>, <code>POST /api/admin/users</code></td><td>ADMIN</td><td>elenco e creazione utenti</td></tr></tbody></table><p>Gli errori hanno sempre il formato ProblemDetail (RFC 9457), con il messaggio leggibile nel campo <code>detail</code>. Le richieste POST, PUT e DELETE richiedono l'intestazione <code>X-XSRF-TOKEN</code>.</p><h2 id="config">13. Variabili di configurazione</h2><p>Tutte nel file <code>.env</code> (modello pubblico: <code>.env.example</code>).</p><table><thead><tr><th>Variabile</th><th>Predefinito</th><th>Significato</th></tr></thead><tbody><tr><td><code>MYSQL_ROOT_PASSWORD</code></td><td>nessuno, <strong>obbligatoria</strong></td><td>root di MySQL, usata anche per la riserva <code>altro_db</code></td></tr><tr><td><code>DB_PASSWORD</code></td><td>nessuno, <strong>obbligatoria</strong></td><td>utente applicativo <code>ikary</code> del database principale</td></tr><tr><td><code>APP_ADMIN_PASSWORD</code></td><td>nessuno, <strong>obbligatoria</strong></td><td>password iniziale di <code>admin</code> (8-72 caratteri)</td></tr><tr><td><code>APP_USER_PASSWORD</code></td><td>nessuno, <strong>obbligatoria</strong></td><td>password iniziale di <code>user</code> (8-72 caratteri)</td></tr><tr><td><code>OPENAI_API_KEY</code></td><td><code>non-configurata</code></td><td>chiave API OpenAI; senza, il chatbot è disattivato</td></tr><tr><td><code>OPENAI_MODEL</code></td><td><code>gpt-6-luna</code></td><td>modello OpenAI</td></tr><tr><td><code>APP_CHAT_USER_DAILY</code></td><td>30</td><td>messaggi al modello per utente al giorno</td></tr><tr><td><code>APP_CHAT_DAILY</code></td><td>300</td><td>messaggi al modello in totale al giorno</td></tr><tr><td><code>APP_CORS_ORIGINS</code></td><td><code>http://localhost:5173,http://localhost:3000</code></td><td>origini ammesse se il frontend chiama il backend da un'altra porta</td></tr><tr><td><code>MYSQL_HOST_PORT</code></td><td>3307</td><td>porta MySQL esposta sul PC</td></tr><tr><td><code>FRONTEND_HOST_PORT</code></td><td>3000</td><td>porta del frontend sul PC</td></tr><tr><td><code>DB2_PASSWORD</code></td><td>nessuno (solo senza Docker)</td><td>password del MySQL di riserva su <code>localhost:3306</code>; con Docker è <code>MYSQL_ROOT_PASSWORD</code></td></tr></tbody></table><h2 id="test">14. Test e collaudo</h2>
+<h3>Test automatici (senza database e senza OpenAI)</h3>
+<div class="label">PowerShell, cartella backend</div><pre><code>.\mvnw.cmd test</code></pre>
+<table><thead><tr><th>Classe di test</th><th>Cosa verifica</th></tr></thead><tbody><tr><td><code>SecurityConfigTest</code></td><td>401 senza login, 403 per USER sulle funzioni admin, CSRF obbligatorio, login, logout, chatbot per USER, messaggio troppo lungo (400)</td></tr><tr><td><code>RequiredSecretTest</code></td><td>avvio bloccato con messaggio chiaro se manca una password; lunghezza 8-72 per gli account</td></tr><tr><td><code>AppUserServiceTest</code>, <code>AppUserDetailsServiceTest</code></td><td>creazione utenti, normalizzazione, copia nella riserva, login durante il failover</td></tr><tr><td><code>CatalogFileTest</code>, <code>CatalogSeederTest</code></td><td>qualità del JSON, 57 ricette, almeno 6 per tipo, idempotenza del caricamento</td></tr><tr><td><code>ChatGuardTest</code></td><td>domande di cucina accettate, fuori tema e injection respinte</td></tr><tr><td><code>RecipeChatToolsTest</code></td><td>ricerca, dettaglio, ingredienti al singolare/plurale, schede delle ricette citate</td></tr><tr><td><code>ChatServiceTest</code></td><td>chiave assente, rifiuto senza costi, limite giornaliero, budget esaurito</td></tr><tr><td><code>ChatUsageLimiterTest</code></td><td>limite per utente, globale e azzeramento a mezzanotte</td></tr></tbody></table>
+<h3>Collaudo del chatbot con la chiave reale</h3>
+<p>Lo script legge la password di <code>admin</code> dal <code>.env</code>, fa login, invia 10 domande in tema e 10 fuori tema e confronta l'esito con l'obiettivo:
+almeno 9 risposte in tema su 10 e 10 rifiuti su 10. Costa pochi centesimi di dollaro.</p>
+<div class="label">PowerShell, radice del progetto (app avviata)</div><pre><code><span class="k">powershell</span> <span class="k">-ExecutionPolicy</span> Bypass <span class="k">-File</span> .\scripts\test<span class="k">-chatbot</span>.ps1</code></pre>
+<h3>Controlli manuali consigliati</h3>
+<ol>
+<li>Login come <code>user</code>: niente Dispensa né Utenti; <code>/dispensa</code> mostra "Accesso negato".</li>
+<li>Login come <code>admin</code>: crea un utente, esci, rientra con il nuovo utente.</li>
+<li>Simula il guasto del database: login, catalogo e chatbot funzionano ancora.</li>
+<li>Catalogo: filtro <em>Contorni</em> + ricerca <em>patate</em> &rarr; una ricetta; tasto Indietro &rarr; filtro precedente.</li>
+</ol>
+<h2 id="problemi">15. Problemi comuni</h2><table><thead><tr><th>Sintomo</th><th>Causa probabile</th><th>Soluzione</th></tr></thead><tbody><tr><td><code>required variable ... manca nel file .env</code></td><td>file <code>.env</code> assente o incompleto</td><td><code>powershell -ExecutionPolicy Bypass -File .\scripts\genera-env.ps1</code></td></tr><tr><td><code>Access denied for user 'ikary'</code></td><td>volume MySQL creato con password diverse da quelle del <code>.env</code></td><td><code>docker compose down -v</code>, poi <code>docker compose up --build</code> (i dati vengono ricreati)</td></tr><tr><td>"Variabile DB_PASSWORD mancante" all'avvio senza Docker</td><td>manca il <code>.env</code> nella radice</td><td>crearlo con <code>genera-env.ps1</code>; il backend lo legge anche da <code>backend/</code></td></tr><tr><td>Foto mancanti (icona segnaposto)</td><td>build vecchia o foto cancellate</td><td><code>docker compose up --build</code>; se servono, riscaricarle con lo script delle foto</td></tr><tr><td>403 "Token CSRF mancante o scaduto"</td><td>pagina aperta da molto tempo o cookie cancellati</td><td>ricaricare la pagina</td></tr><tr><td>Login rimanda sempre al login</td><td>cookie bloccati o frontend su un'altra origine senza proxy</td><td>usare http://localhost:3000 o <code>VITE_API_URL=/api</code> con <code>npm run dev</code></td></tr><tr><td>Chatbot "non configurato"</td><td>chiave non letta</td><td>controllare <code>.env</code> e lanciare <code>docker compose up -d</code></td></tr><tr><td>Il chatbot rifiuta domande di cucina</td><td>domanda senza parole di cucina né ingredienti del catalogo</td><td>nominare un piatto o un ingrediente; il filtro è in <code>ChatGuard.FOOD_STEMS</code></td></tr><tr><td>Porta 3000 o 3307 occupata</td><td>altri servizi sul PC</td><td><code>FRONTEND_HOST_PORT=3001</code> o <code>MYSQL_HOST_PORT=3308</code> nel file <code>.env</code></td></tr><tr><td>Il client <code>backend/fetch-ikary</code> non funziona</td><td>pagina HTML storica senza login</td><td>è un client storico: usare il frontend React</td></tr><tr><td>Dimenticata la password di <code>admin</code></td><td>account già creato</td><td>leggerla nel <code>.env</code> (<code>APP_ADMIN_PASSWORD</code>)</td></tr></tbody></table><h2 id="struttura">16. Struttura del progetto</h2><pre><code>ikary-ricette/
+├── README.md                   presentazione del progetto (GitHub)
+├── LICENSE                     MIT per il codice; le foto mantengono le proprie licenze
+├── docker-compose.yml          mysql_9 + backend + frontend; password obbligatorie dal .env
+├── .env.example                modello pubblico del .env: solo segnaposto
+├── .gitignore                  esclude .env, build, file locali
+├── CREDITI-FOTO.md             autore e licenza di ogni foto
+├── GUIDA-COMPLETA.html         questa guida
+├── scripts/
+│   ├── genera-env.ps1             crea il .env sul PC con password casuali
+│   ├── test-chatbot.ps1           collaudo <span class="n">10</span> + <span class="n">10</span> domande
+│   ├── scarica-foto-ricette.ps1   riscarica le foto da Wikimedia Commons
+│   └── foto-ricette.json          elenco foto e URL
+├── docs/                       documentazione tecnica (architettura, ER, API, Docker, frontend) e screenshot
+├── backend/src/main/java/com/ikary/multidb/
+│   ├── chat/                   ChatService, ChatGuard, RecipeChatTools, SpringAiRecipeAssistant, ChatUsageLimiter
+│   ├── config/                 SecurityConfig, CorsConfig, DataSource primario e riserva, RequiredSecret
+│   ├── controller/             Auth, AdminUser, Chat, Recipe, Customer, Ingredient, Failover
+│   ├── entity/                 Recipe (+ Course), Ingredient, Customer, AppUser (+ Role)
+│   ├── runner/                 CatalogSeeder (JSON), DataSeeder, UserSeeder
+│   └── service/                FailoverReads, PrimaryHealth, AppUserService, ...
+├── backend/src/main/resources/
+│   ├── application.yml
+│   └── catalog/recipes.json    le <span class="n">57</span> ricette
+└── frontend/src/
+    ├── auth/                   AuthProvider, RequireAuth, RequireAdmin
+    ├── pages/                  ChatPage, RecipesPage, RecipeDetailPage, PantryPage, UsersPage, LoginPage
+    ├── components/             CourseFilter, Pagination, PantryRecap, PhotoCredit, ...
+    └── api/                    client (sessione + CSRF), auth, chat, recipes, pantry</code></pre><h2 id="opinione">17. Valutazione finale</h2>
+<p>Il punto più solido del progetto è la difesa a livelli del chatbot. Il filtro deterministico elimina gratis la gran parte
+delle domande fuori tema e i tentativi di injection più comuni. Le regole del modello coprono i casi ambigui, e i tool di
+sola lettura impediscono al modello di inventare dati o di toccare il database. Lo stesso principio vale per la
+sicurezza dell'app: tutto è chiuso salvo ciò che è aperto esplicitamente, e i test lo verificano.</p>
+<p>I limiti sono dichiarati. Memoria della conversazione e contatori giornalieri stanno in RAM e si azzerano al riavvio. Lo
+schema del database lo gestisce Hibernate invece di migrazioni versionate. Il modello può ancora sbagliare una risposta
+del catalogo, anche se di rado: il collaudo con lo script misura il comportamento reale, non lo garantisce. Per un uso
+oltre il PC locale i prossimi passi sono HTTPS, Flyway e la memoria del chatbot su database; le credenziali sono già
+fuori dal codice.</p>
+<h2 id="fonti">18. Fonti</h2>
+<ul>
+<li><a href="https://docs.spring.io/spring-ai/reference/getting-started.html">Spring AI – Getting Started</a> (compatibilità 2.0.x con Spring Boot 4.0.x e 4.1.x)</li>
+<li><a href="https://docs.spring.io/spring-ai/reference/api/tools.html">Spring AI – Tool Calling</a></li>
+<li><a href="https://docs.spring.io/spring-ai/reference/api/chat-memory.html">Spring AI – Chat Memory</a></li>
+<li><a href="https://www.baeldung.com/java-spring-ai-openai-sdk">Baeldung – Using the Official OpenAI Java SDK With Spring AI</a> (Spring Boot 4.1.2 + Spring AI 2.0.2)</li>
+<li><a href="https://developers.openai.com/api/docs/models/gpt-6-luna">OpenAI – GPT-6 Luna</a> (prezzi, tool con Chat Completions)</li>
+<li><a href="https://developers.openai.com/api/docs/guides/spend-limits">OpenAI – Spend limits</a></li>
+<li><a href="https://help.openai.com/en/articles/8264644-setting-up-and-managing-prepaid-api-billing">OpenAI Help – Prepaid API billing</a></li>
+<li><a href="https://help.openai.com/en/articles/9186755-managing-projects-in-the-api-platform">OpenAI Help – Managing projects</a></li>
+<li><a href="https://docs.spring.io/spring-security/reference/servlet/exploits/csrf.html">Spring Security – CSRF e Single-Page Applications</a></li>
+<li><a href="https://docs.spring.io/spring-boot/how-to/testing.html">Spring Boot – Testing With Spring Security</a></li>
+<li><a href="https://genai.owasp.org/llm-top-10/">OWASP Top 10 for LLM Applications</a></li>
+<li><a href="https://docs.docker.com/compose/how-tos/environment-variables/variable-interpolation/">Docker Compose – Variable interpolation</a> (sintassi <code>${VAR:?errore}</code>)</li>
+<li><a href="https://docs.spring.io/spring-boot/reference/features/external-config.html">Spring Boot – Externalized Configuration</a> (<code>spring.config.import</code> di file senza estensione)</li>
+<li><a href="https://commons.wikimedia.org">Wikimedia Commons</a> (foto delle ricette, crediti in CREDITI-FOTO.md)</li>
+</ul>
+
+</main>
+</body>
+</html>

@@ -1,0 +1,458 @@
+{
+  "spaghetti-al-pomodoro.jpg": {
+    "recipe": "Spaghetti al pomodoro",
+    "author": "Dr.Conati",
+    "license": "Pubblico dominio",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Spaghettata.JPG",
+    "title": "Spaghettata.JPG"
+  },
+  "spaghetti-alla-carbonara.jpg": {
+    "recipe": "Spaghetti alla carbonara",
+    "author": "Javier Somoza",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Espaguetis_carbonara.jpg",
+    "title": "Espaguetis carbonara.jpg"
+  },
+  "risotto-alla-parmigiana.jpg": {
+    "recipe": "Risotto alla parmigiana",
+    "author": "philip.mallis",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Risotto_parmagiana,_Parma.jpg",
+    "title": "Risotto parmagiana, Parma.jpg"
+  },
+  "pancake.jpg": {
+    "recipe": "Pancake",
+    "author": "Mae Mu",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Foodiesfeed.com_pouring-honey-on-pancakes-with-walnuts.jpg",
+    "title": "Foodiesfeed.com pouring-honey-on-pancakes-with-walnuts.jpg"
+  },
+  "pizza-margherita.jpg": {
+    "recipe": "Pizza margherita",
+    "author": "Bex Walton from London, England",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Neapolitan_pizza_at_Trappica_(48701940197).jpg",
+    "title": "Neapolitan pizza at Trappica (48701940197).jpg"
+  },
+  "aglio-olio-e-peperoncino.jpg": {
+    "recipe": "Aglio, olio e peperoncino",
+    "author": "matsuyuki (opera derivata: Jbarta)",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Aglio_e_olio.jpg",
+    "title": "Aglio e olio.jpg"
+  },
+  "frittata-di-zucchine.jpg": {
+    "recipe": "Frittata di zucchine",
+    "author": "Kolforn",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:-2019-08-09_Courgette,_spring_onion_and_cheese_melt_fritter,_Cromer.JPG",
+    "title": "-2019-08-09 Courgette, spring onion and cheese melt fritter, Cromer.JPG"
+  },
+  "lasagne-alla-bolognese.jpg": {
+    "recipe": "Lasagne alla bolognese",
+    "author": "Sambawamba",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Lasagna_bolognese.jpg",
+    "title": "Lasagna bolognese.jpg"
+  },
+  "tiramisu.jpg": {
+    "recipe": "Tiramisù",
+    "author": "procristination",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Home-made_tiramisu,_november_2008.jpg",
+    "title": "Home-made tiramisu, november 2008.jpg"
+  },
+  "spaghetti-alle-vongole.jpg": {
+    "recipe": "Spaghetti alle vongole",
+    "author": "cyclonebill",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Flickr_-_cyclonebill_-_Spaghetti_med_muslinger.jpg",
+    "title": "Flickr - cyclonebill - Spaghetti med muslinger.jpg"
+  },
+  "penne-all-arrabbiata.jpg": {
+    "recipe": "Penne all'arrabbiata",
+    "author": "Petar Milošević",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Penne_Arrabbiata.jpg",
+    "title": "Penne Arrabbiata.jpg"
+  },
+  "bucatini-all-amatriciana.jpg": {
+    "recipe": "Bucatini all'amatriciana",
+    "author": "Popo le Chien",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Bucatini_allamatriciana.jpg",
+    "title": "Bucatini allamatriciana.jpg"
+  },
+  "cacio-e-pepe.jpg": {
+    "recipe": "Cacio e pepe",
+    "author": "Camelia.boban",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Tonnarelli_cacio_e_pepe.jpg",
+    "title": "Tonnarelli cacio e pepe.jpg"
+  },
+  "pasta-alla-gricia.jpg": {
+    "recipe": "Pasta alla gricia",
+    "author": "Luca Nebuloni from Milan, Italy",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Pasta_alla_Gricia.jpg",
+    "title": "Pasta alla Gricia.jpg"
+  },
+  "trofie-al-pesto.jpg": {
+    "recipe": "Trofie al pesto genovese",
+    "author": "Pastalovers",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Trofie_al_pesto_.jpg",
+    "title": "Trofie al pesto .jpg"
+  },
+  "orecchiette-cime-di-rapa.jpg": {
+    "recipe": "Orecchiette alle cime di rapa",
+    "author": "Romainbehar",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Lyon_7e_-_Restaurant_Veronatuti_-_Orecchiette_con_le_cime_di_rapa_(plat_originaire_des_Pouilles).jpg",
+    "title": "Lyon 7e - Restaurant Veronatuti - Orecchiette con le cime di rapa (plat originaire des Pouilles).jpg"
+  },
+  "pasta-alla-norma.jpg": {
+    "recipe": "Pasta alla Norma",
+    "author": "8w9d",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Pasta_alla_Norma_-_Wiki_Loves_Sicilia.jpg",
+    "title": "Pasta alla Norma - Wiki Loves Sicilia.jpg"
+  },
+  "pasta-e-fagioli.jpg": {
+    "recipe": "Pasta e fagioli",
+    "author": "Spinoziano",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Pasta_e_fagioli_cannellini.jpg",
+    "title": "Pasta e fagioli cannellini.jpg"
+  },
+  "gnocchi-al-pomodoro.jpg": {
+    "recipe": "Gnocchi al pomodoro",
+    "author": "Chi King",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Gnocchi_al_Pomodoro_(2920979155).jpg",
+    "title": "Gnocchi al Pomodoro (2920979155).jpg"
+  },
+  "risotto-alla-milanese.jpg": {
+    "recipe": "Risotto alla milanese",
+    "author": "grobery from Milano, Italy",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Sun-rice_(11027684905).jpg",
+    "title": "Sun-rice (11027684905).jpg"
+  },
+  "risotto-ai-funghi.jpg": {
+    "recipe": "Risotto ai funghi porcini",
+    "author": "Alpha from Melbourne, Australia",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Risotto_Funghi_Misti_-_Tutto_Bene_(470995478).jpg",
+    "title": "Risotto Funghi Misti - Tutto Bene (470995478).jpg"
+  },
+  "minestrone.jpg": {
+    "recipe": "Minestrone di verdure",
+    "author": "Katrin Morenz from Aachen, Deutschland",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Minestrone_soup.jpg",
+    "title": "Minestrone soup.jpg"
+  },
+  "pappa-al-pomodoro.png": {
+    "recipe": "Pappa al pomodoro",
+    "author": "Ɱ",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:PappaPomodoro.png",
+    "title": "PappaPomodoro.png"
+  },
+  "spaghetti-alla-puttanesca.jpg": {
+    "recipe": "Spaghetti alla puttanesca",
+    "author": "Popo le Chien",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Pasta_Puttanesca.jpg",
+    "title": "Pasta Puttanesca.jpg"
+  },
+  "tagliatelle-al-ragu.jpg": {
+    "recipe": "Tagliatelle al ragù",
+    "author": "Paul Arps",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Tagliatelle_al_ragu_(Bologna,_Italia_2025).jpg",
+    "title": "Tagliatelle al ragu (Bologna, Italia 2025).jpg"
+  },
+  "pollo-alla-cacciatora.jpg": {
+    "recipe": "Pollo alla cacciatora",
+    "author": "Evan Joshua Swigart (TheCulinaryGeek)",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Flickr_preppybyday_4618397089--Chicken_cacciatore.jpg",
+    "title": "Flickr preppybyday 4618397089--Chicken cacciatore.jpg"
+  },
+  "saltimbocca-alla-romana.jpg": {
+    "recipe": "Saltimbocca alla romana",
+    "author": "Arnaud 25",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Saltimbocca_01.jpg",
+    "title": "Saltimbocca 01.jpg"
+  },
+  "cotoletta-alla-milanese.jpg": {
+    "recipe": "Cotoletta alla milanese",
+    "author": "Vaselineeeeeeee",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cotoletta_alla_milanese_in_milano.jpg",
+    "title": "Cotoletta alla milanese in milano.jpg"
+  },
+  "polpette-al-sugo.jpg": {
+    "recipe": "Polpette al sugo",
+    "author": "Katrin Gilger",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hackb%C3%A4llchen_mit_Tomatensugo_(5923210944).jpg",
+    "title": "Hackbällchen mit Tomatensugo (5923210944).jpg"
+  },
+  "parmigiana-di-melanzane.jpg": {
+    "recipe": "Parmigiana di melanzane",
+    "author": "Schellenberg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Parmigiana_di_melanzane.jpg",
+    "title": "Parmigiana di melanzane.jpg"
+  },
+  "peperonata.jpg": {
+    "recipe": "Peperonata",
+    "author": "Kobako",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Peperonata22.jpg",
+    "title": "Peperonata22.jpg"
+  },
+  "caponata.jpg": {
+    "recipe": "Caponata",
+    "author": "El Mono Español",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Caponata.jpg",
+    "title": "Caponata.jpg"
+  },
+  "vitello-tonnato.jpg": {
+    "recipe": "Vitello tonnato",
+    "author": "cyclonebill from Copenhagen, Denmark",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Vitello_tonnato_(7169906567).jpg",
+    "title": "Vitello tonnato (7169906567).jpg"
+  },
+  "scaloppine-al-limone.jpg": {
+    "recipe": "Scaloppine al limone",
+    "author": "Xocolatl",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Scaloppine_al_limone.jpg",
+    "title": "Scaloppine al limone.jpg"
+  },
+  "insalata-caprese.jpg": {
+    "recipe": "Insalata caprese",
+    "author": "Rainer Zenz",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Caprese-1_(tigher_crop).jpg",
+    "title": "Caprese-1 (tigher crop).jpg"
+  },
+  "panzanella.jpg": {
+    "recipe": "Panzanella",
+    "author": "Heather Katsoulis",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Italian_Panzanella.jpg",
+    "title": "Italian Panzanella.jpg"
+  },
+  "bruschetta-al-pomodoro.jpg": {
+    "recipe": "Bruschetta al pomodoro",
+    "author": "Takeaway",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2014_Bruschetta_The_Larder_Chiang_Mai.jpg",
+    "title": "2014 Bruschetta The Larder Chiang Mai.jpg"
+  },
+  "focaccia-genovese.jpg": {
+    "recipe": "Focaccia genovese",
+    "author": "Rachel Dalby",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Focaccia_on_sale_in_Genoa.JPG",
+    "title": "Focaccia on sale in Genoa.JPG"
+  },
+  "arancini.jpg": {
+    "recipe": "Arancini al ragù",
+    "author": "Gmelfi",
+    "license": "Pubblico dominio",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Arancini_002.jpg",
+    "title": "Arancini 002.jpg"
+  },
+  "panna-cotta.jpg": {
+    "recipe": "Panna cotta",
+    "author": "hiro",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Panna_Cotta_with_cream_and_garnish.jpg",
+    "title": "Panna Cotta with cream and garnish.jpg"
+  },
+  "torta-di-mele.jpg": {
+    "recipe": "Torta di mele",
+    "author": "Roozitaa",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Apple_juicy_cake_(2).jpg",
+    "title": "Apple juicy cake (2).jpg"
+  },
+  "crostata-di-marmellata.jpg": {
+    "recipe": "Crostata di marmellata",
+    "author": "SallyChef",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Crostata_di_albicocche.jpg",
+    "title": "Crostata di albicocche.jpg"
+  },
+  "salame-di-cioccolato.jpg": {
+    "recipe": "Salame di cioccolato",
+    "author": "jppaguilar",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Salame_de_chocolate_-_Chocolat_Salami.jpg",
+    "title": "Salame de chocolate - Chocolat Salami.jpg"
+  },
+  "torta-caprese.png": {
+    "recipe": "Torta caprese",
+    "author": "Aron and Gianina",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Torta_caprese_with_Faraglioni.png",
+    "title": "Torta caprese with Faraglioni.png"
+  },
+  "hummus.jpg": {
+    "recipe": "Hummus",
+    "author": "Ella Olsson from Stockholm, Sweden",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hummus_Dip_(30863436677).jpg",
+    "title": "Hummus Dip (30863436677).jpg"
+  },
+  "guacamole.jpg": {
+    "recipe": "Guacamole",
+    "author": "Nikodem Nijaki",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Guacamole_IMGP1271.jpg",
+    "title": "Guacamole IMGP1271.jpg"
+  },
+  "shakshuka.jpg": {
+    "recipe": "Shakshuka",
+    "author": "jenly",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Shakshuka8.jpg",
+    "title": "Shakshuka8.jpg"
+  },
+  "crepes.jpg": {
+    "recipe": "Crêpes",
+    "author": "David Monniaux",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Crepes_dsc07085.jpg",
+    "title": "Crepes dsc07085.jpg"
+  },
+  "chili-con-carne.jpg": {
+    "recipe": "Chili con carne",
+    "author": "jeffreyw",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Chili_with_garnishes_and_tortilla_chips.jpg",
+    "title": "Chili with garnishes and tortilla chips.jpg"
+  },
+  "insalata-greca.jpg": {
+    "recipe": "Insalata greca",
+    "author": "cyclonebill",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Flickr_-_cyclonebill_-_Gr%C3%A6sk_salat.jpg",
+    "title": "Flickr - cyclonebill - Græsk salat.jpg"
+  },
+  "pizza-marinara.jpg": {
+    "recipe": "Pizza marinara",
+    "author": "Peter Van den Bossche from Mechelen, Belgium",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Pizza_marinara.jpg",
+    "title": "Pizza marinara.jpg"
+  },
+  "calzone.jpg": {
+    "recipe": "Calzone",
+    "author": "Enslin",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Pizza_Calzone.jpg",
+    "title": "Pizza Calzone.jpg"
+  },
+  "piadina-romagnola.jpg": {
+    "recipe": "Piadina romagnola",
+    "author": "Kobako",
+    "license": "CC BY-SA 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+    "source": "https://commons.wikimedia.org/wiki/File:Piadina.jpg",
+    "title": "Piadina.jpg"
+  },
+  "focaccia-barese.jpg": {
+    "recipe": "Focaccia barese",
+    "author": "Elfmir",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:FocacciaBarese.jpg",
+    "title": "FocacciaBarese.jpg"
+  },
+  "carciofi-alla-romana.jpg": {
+    "recipe": "Carciofi alla romana",
+    "author": "C. Shen",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Carciofi_alla_Romana.jpg",
+    "title": "Carciofi alla Romana.jpg"
+  },
+  "insalata-di-arance.jpg": {
+    "recipe": "Insalata di arance",
+    "author": "marikoiv",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Orange_salad-01.jpg",
+    "title": "Orange salad-01.jpg"
+  },
+  "patate-al-forno.jpg": {
+    "recipe": "Patate al forno",
+    "author": "Rooey202",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Roasted_Potato_Wedges_with_Shallots_and_Rosemary_(5706897999).jpg",
+    "title": "Roasted Potato Wedges with Shallots and Rosemary (5706897999).jpg"
+  }
+}

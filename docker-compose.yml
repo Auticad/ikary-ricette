@@ -1,0 +1,85 @@
+# Avvio di tutta l'app:   docker compose up --build
+# Frontend  http://localhost:3000   (Nginx: file React + proxy /api -> backend; porta: FRONTEND_HOST_PORT)
+# Backend   http://localhost:8082/api/recipes
+# MySQL     localhost:3307          (3306 e 3310 restano liberi per i MySQL già presenti sul PC)
+#
+# Credenziali: NESSUN valore predefinito. Compose le legge dal file .env accanto a questo file
+# (creato sul PC da scripts/genera-env.ps1, escluso da git). Se ne manca una, compose si ferma
+# con un messaggio invece di avviare MySQL con una password nota a tutti.
+
+# Nome del progetto compose fisso: container, rete e volume si chiamano "ikary-ricette-..."
+# qualunque sia il nome della cartella in cui il repository viene clonato.
+name: ikary-ricette
+
+services:
+  mysql_9:
+    image: mysql:9
+    # Niente container_name: evita conflitti con altri container MySQL sul PC.
+    # Dentro la rete di compose il nome del servizio "mysql_9" resta l'host da usare.
+    restart: unless-stopped
+    environment:
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD:?manca nel file .env - esegui scripts/genera-env.ps1}
+      # Database PRINCIPALE + utente applicativo (stessi nomi di application.yml / init-ikary-db.sql)
+      MYSQL_DATABASE: ikary_db
+      MYSQL_USER: ${DB_USER:-ikary}
+      MYSQL_PASSWORD: ${DB_PASSWORD:?manca nel file .env - esegui scripts/genera-env.ps1}
+    ports:
+      - "${MYSQL_HOST_PORT:-3307}:3306"
+    volumes:
+      - mysql_data:/var/lib/mysql
+    healthcheck:
+      # $$ = "$" letterale: la variabile viene letta dentro il container
+      test: ["CMD-SHELL", "mysqladmin ping -h 127.0.0.1 -uroot -p$$MYSQL_ROOT_PASSWORD --silent"]
+      interval: 5s
+      timeout: 5s
+      retries: 30
+      start_period: 20s
+
+  backend:
+    build: ./backend
+    restart: unless-stopped
+    depends_on:
+      mysql_9:
+        condition: service_healthy
+    environment:
+      SERVER_PORT: 8082
+      # Primario: ikary_db con utente applicativo
+      DB_HOST: mysql_9
+      DB_PORT: 3306
+      DB_NAME: ikary_db
+      DB_USER: ${DB_USER:-ikary}
+      DB_PASSWORD: ${DB_PASSWORD:?manca nel file .env - esegui scripts/genera-env.ps1}
+      # Secondario (copia di riserva): altro_db sullo stesso server, creato al primo avvio
+      # (createDatabaseIfNotExist) -> serve un utente con CREATE: root.
+      DB2_HOST: mysql_9
+      DB2_PORT: 3306
+      DB2_NAME: altro_db
+      DB2_USER: root
+      DB2_PASSWORD: ${MYSQL_ROOT_PASSWORD:?manca nel file .env - esegui scripts/genera-env.ps1}
+      # Account iniziali (creati al primo avvio, poi non più modificati da qui)
+      APP_ADMIN_PASSWORD: ${APP_ADMIN_PASSWORD:?manca nel file .env - esegui scripts/genera-env.ps1}
+      APP_USER_PASSWORD: ${APP_USER_PASSWORD:?manca nel file .env - esegui scripts/genera-env.ps1}
+      # Chatbot: la chiave sta nel file .env (escluso da git). Facoltativa.
+      # Senza chiave l'app funziona lo stesso e il chatbot risponde "non configurato".
+      OPENAI_API_KEY: ${OPENAI_API_KEY:-non-configurata}
+      OPENAI_MODEL: ${OPENAI_MODEL:-gpt-6-luna}
+      APP_CHAT_USER_DAILY: ${APP_CHAT_USER_DAILY:-30}
+      APP_CHAT_DAILY: ${APP_CHAT_DAILY:-300}
+    ports:
+      - "8082:8082"
+
+  frontend:
+    build:
+      context: ./frontend
+      args:
+        # Relativo: il browser chiama Nginx sulla stessa origine, Nginx inoltra a backend:8082
+        VITE_API_URL: /api
+    restart: unless-stopped
+    depends_on:
+      - backend
+    ports:
+      # Se la 3000 è occupata: FRONTEND_HOST_PORT=3001 docker compose up --build
+      - "${FRONTEND_HOST_PORT:-3000}:80"
+
+volumes:
+  mysql_data:

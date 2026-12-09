@@ -1,0 +1,40 @@
+# ---------------------------------------------------------------
+# Segreti: restano SOLO sul PC. Si pubblica solo il modello .env.example
+# ---------------------------------------------------------------
+.env
+.env.*
+!.env.example
+frontend/.env.development
+frontend/.env.local
+*.pem
+*.key
+
+# ---------------------------------------------------------------
+# File generati
+# ---------------------------------------------------------------
+frontend/node_modules/
+frontend/dist/
+backend/target/
+*.log
+
+# ---------------------------------------------------------------
+# File locali e strumenti (non fanno parte del progetto pubblicato)
+# ---------------------------------------------------------------
+_backup/
+tasks.db
+.claude/
+.vscode/
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Guide e appunti personali non legati al progetto
+FRONTEND-DOCKER-CLAUDE.md
+FRONTEND-DOCKER-CLAUDE.html
+guida-skill-expert-react.html
+guida_hikaricp_spring_boot_mysql.html
+
+# Vecchia guida del solo backend, sostituita da README.md e docs/
+backend/README.md
+backend/README.html

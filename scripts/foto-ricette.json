@@ -1,0 +1,287 @@
+[
+  {
+    "file": "spaghetti-al-pomodoro.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Spaghettata.JPG/960px-Spaghettata.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Spaghettata.JPG"
+  },
+  {
+    "file": "spaghetti-alla-carbonara.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Espaguetis_carbonara.jpg/960px-Espaguetis_carbonara.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Espaguetis_carbonara.jpg"
+  },
+  {
+    "file": "risotto-alla-parmigiana.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Risotto_parmagiana%2C_Parma.jpg/960px-Risotto_parmagiana%2C_Parma.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Risotto_parmagiana,_Parma.jpg"
+  },
+  {
+    "file": "pancake.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Foodiesfeed.com_pouring-honey-on-pancakes-with-walnuts.jpg/960px-Foodiesfeed.com_pouring-honey-on-pancakes-with-walnuts.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Foodiesfeed.com_pouring-honey-on-pancakes-with-walnuts.jpg"
+  },
+  {
+    "file": "pizza-margherita.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Neapolitan_pizza_at_Trappica_%2848701940197%29.jpg/960px-Neapolitan_pizza_at_Trappica_%2848701940197%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Neapolitan_pizza_at_Trappica_(48701940197).jpg"
+  },
+  {
+    "file": "aglio-olio-e-peperoncino.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Aglio_e_olio.jpg/960px-Aglio_e_olio.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Aglio_e_olio.jpg"
+  },
+  {
+    "file": "frittata-di-zucchine.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/-2019-08-09_Courgette%2C_spring_onion_and_cheese_melt_fritter%2C_Cromer.JPG/960px--2019-08-09_Courgette%2C_spring_onion_and_cheese_melt_fritter%2C_Cromer.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:-2019-08-09_Courgette,_spring_onion_and_cheese_melt_fritter,_Cromer.JPG"
+  },
+  {
+    "file": "lasagne-alla-bolognese.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Lasagna_bolognese.jpg/960px-Lasagna_bolognese.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Lasagna_bolognese.jpg"
+  },
+  {
+    "file": "tiramisu.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Home-made_tiramisu%2C_november_2008.jpg/960px-Home-made_tiramisu%2C_november_2008.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Home-made_tiramisu,_november_2008.jpg"
+  },
+  {
+    "file": "spaghetti-alle-vongole.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Flickr_-_cyclonebill_-_Spaghetti_med_muslinger.jpg/960px-Flickr_-_cyclonebill_-_Spaghetti_med_muslinger.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flickr_-_cyclonebill_-_Spaghetti_med_muslinger.jpg"
+  },
+  {
+    "file": "penne-all-arrabbiata.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Penne_Arrabbiata.jpg/960px-Penne_Arrabbiata.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Penne_Arrabbiata.jpg"
+  },
+  {
+    "file": "bucatini-all-amatriciana.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Bucatini_allamatriciana.jpg/960px-Bucatini_allamatriciana.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Bucatini_allamatriciana.jpg"
+  },
+  {
+    "file": "cacio-e-pepe.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Tonnarelli_cacio_e_pepe.jpg/960px-Tonnarelli_cacio_e_pepe.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Tonnarelli_cacio_e_pepe.jpg"
+  },
+  {
+    "file": "pasta-alla-gricia.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Pasta_alla_Gricia.jpg/960px-Pasta_alla_Gricia.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Pasta_alla_Gricia.jpg"
+  },
+  {
+    "file": "trofie-al-pesto.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Trofie_al_pesto_.jpg/960px-Trofie_al_pesto_.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Trofie_al_pesto_.jpg"
+  },
+  {
+    "file": "orecchiette-cime-di-rapa.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Lyon_7e_-_Restaurant_Veronatuti_-_Orecchiette_con_le_cime_di_rapa_%28plat_originaire_des_Pouilles%29.jpg/960px-Lyon_7e_-_Restaurant_Veronatuti_-_Orecchiette_con_le_cime_di_rapa_%28plat_originaire_des_Pouilles%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Lyon_7e_-_Restaurant_Veronatuti_-_Orecchiette_con_le_cime_di_rapa_(plat_originaire_des_Pouilles).jpg"
+  },
+  {
+    "file": "pasta-alla-norma.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Pasta_alla_Norma_-_Wiki_Loves_Sicilia.jpg/960px-Pasta_alla_Norma_-_Wiki_Loves_Sicilia.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Pasta_alla_Norma_-_Wiki_Loves_Sicilia.jpg"
+  },
+  {
+    "file": "pasta-e-fagioli.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Pasta_e_fagioli_cannellini.jpg/960px-Pasta_e_fagioli_cannellini.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Pasta_e_fagioli_cannellini.jpg"
+  },
+  {
+    "file": "gnocchi-al-pomodoro.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Gnocchi_al_Pomodoro_%282920979155%29.jpg/960px-Gnocchi_al_Pomodoro_%282920979155%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Gnocchi_al_Pomodoro_(2920979155).jpg"
+  },
+  {
+    "file": "risotto-alla-milanese.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Sun-rice_%2811027684905%29.jpg/960px-Sun-rice_%2811027684905%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Sun-rice_(11027684905).jpg"
+  },
+  {
+    "file": "risotto-ai-funghi.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Risotto_Funghi_Misti_-_Tutto_Bene_%28470995478%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Risotto_Funghi_Misti_-_Tutto_Bene_(470995478).jpg"
+  },
+  {
+    "file": "minestrone.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Minestrone_soup.jpg/960px-Minestrone_soup.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Minestrone_soup.jpg"
+  },
+  {
+    "file": "pappa-al-pomodoro.png",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/PappaPomodoro.png/960px-PappaPomodoro.png",
+    "source": "https://commons.wikimedia.org/wiki/File:PappaPomodoro.png"
+  },
+  {
+    "file": "spaghetti-alla-puttanesca.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Pasta_Puttanesca.jpg/960px-Pasta_Puttanesca.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Pasta_Puttanesca.jpg"
+  },
+  {
+    "file": "tagliatelle-al-ragu.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Tagliatelle_al_ragu_%28Bologna%2C_Italia_2025%29.jpg/960px-Tagliatelle_al_ragu_%28Bologna%2C_Italia_2025%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Tagliatelle_al_ragu_(Bologna,_Italia_2025).jpg"
+  },
+  {
+    "file": "pollo-alla-cacciatora.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Flickr_preppybyday_4618397089--Chicken_cacciatore.jpg/960px-Flickr_preppybyday_4618397089--Chicken_cacciatore.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flickr_preppybyday_4618397089--Chicken_cacciatore.jpg"
+  },
+  {
+    "file": "saltimbocca-alla-romana.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Saltimbocca_01.jpg/960px-Saltimbocca_01.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Saltimbocca_01.jpg"
+  },
+  {
+    "file": "cotoletta-alla-milanese.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Cotoletta_alla_milanese_in_milano.jpg/960px-Cotoletta_alla_milanese_in_milano.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Cotoletta_alla_milanese_in_milano.jpg"
+  },
+  {
+    "file": "polpette-al-sugo.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Hackb%C3%A4llchen_mit_Tomatensugo_%285923210944%29.jpg/960px-Hackb%C3%A4llchen_mit_Tomatensugo_%285923210944%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Hackb%C3%A4llchen_mit_Tomatensugo_(5923210944).jpg"
+  },
+  {
+    "file": "parmigiana-di-melanzane.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Parmigiana_di_melanzane.jpg/960px-Parmigiana_di_melanzane.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Parmigiana_di_melanzane.jpg"
+  },
+  {
+    "file": "peperonata.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Peperonata22.jpg/960px-Peperonata22.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Peperonata22.jpg"
+  },
+  {
+    "file": "caponata.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Caponata.jpg/960px-Caponata.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Caponata.jpg"
+  },
+  {
+    "file": "vitello-tonnato.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Vitello_tonnato_%287169906567%29.jpg/960px-Vitello_tonnato_%287169906567%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Vitello_tonnato_(7169906567).jpg"
+  },
+  {
+    "file": "scaloppine-al-limone.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Scaloppine_al_limone.jpg/960px-Scaloppine_al_limone.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Scaloppine_al_limone.jpg"
+  },
+  {
+    "file": "insalata-caprese.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Caprese-1_%28tigher_crop%29.jpg/960px-Caprese-1_%28tigher_crop%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Caprese-1_(tigher_crop).jpg"
+  },
+  {
+    "file": "panzanella.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Italian_Panzanella.jpg/960px-Italian_Panzanella.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Italian_Panzanella.jpg"
+  },
+  {
+    "file": "bruschetta-al-pomodoro.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/2014_Bruschetta_The_Larder_Chiang_Mai.jpg/960px-2014_Bruschetta_The_Larder_Chiang_Mai.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:2014_Bruschetta_The_Larder_Chiang_Mai.jpg"
+  },
+  {
+    "file": "focaccia-genovese.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Focaccia_on_sale_in_Genoa.JPG/960px-Focaccia_on_sale_in_Genoa.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Focaccia_on_sale_in_Genoa.JPG"
+  },
+  {
+    "file": "arancini.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Arancini_002.jpg/960px-Arancini_002.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Arancini_002.jpg"
+  },
+  {
+    "file": "panna-cotta.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Panna_Cotta_with_cream_and_garnish.jpg/960px-Panna_Cotta_with_cream_and_garnish.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Panna_Cotta_with_cream_and_garnish.jpg"
+  },
+  {
+    "file": "torta-di-mele.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Apple_juicy_cake_%282%29.jpg/960px-Apple_juicy_cake_%282%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Apple_juicy_cake_(2).jpg"
+  },
+  {
+    "file": "crostata-di-marmellata.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Crostata_di_albicocche.jpg/960px-Crostata_di_albicocche.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Crostata_di_albicocche.jpg"
+  },
+  {
+    "file": "salame-di-cioccolato.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Salame_de_chocolate_-_Chocolat_Salami.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Salame_de_chocolate_-_Chocolat_Salami.jpg"
+  },
+  {
+    "file": "torta-caprese.png",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Torta_caprese_with_Faraglioni.png/960px-Torta_caprese_with_Faraglioni.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Torta_caprese_with_Faraglioni.png"
+  },
+  {
+    "file": "hummus.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Hummus_Dip_%2830863436677%29.jpg/960px-Hummus_Dip_%2830863436677%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Hummus_Dip_(30863436677).jpg"
+  },
+  {
+    "file": "guacamole.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Guacamole_IMGP1271.jpg/960px-Guacamole_IMGP1271.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Guacamole_IMGP1271.jpg"
+  },
+  {
+    "file": "shakshuka.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Shakshuka8.jpg/960px-Shakshuka8.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Shakshuka8.jpg"
+  },
+  {
+    "file": "crepes.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Crepes_dsc07085.jpg/960px-Crepes_dsc07085.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Crepes_dsc07085.jpg"
+  },
+  {
+    "file": "chili-con-carne.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Chili_with_garnishes_and_tortilla_chips.jpg/960px-Chili_with_garnishes_and_tortilla_chips.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Chili_with_garnishes_and_tortilla_chips.jpg"
+  },
+  {
+    "file": "insalata-greca.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Flickr_-_cyclonebill_-_Gr%C3%A6sk_salat.jpg/960px-Flickr_-_cyclonebill_-_Gr%C3%A6sk_salat.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flickr_-_cyclonebill_-_Gr%C3%A6sk_salat.jpg"
+  },
+  {
+    "file": "pizza-marinara.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Pizza_marinara.jpg/960px-Pizza_marinara.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Pizza_marinara.jpg"
+  },
+  {
+    "file": "calzone.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Pizza_Calzone.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Pizza_Calzone.jpg"
+  },
+  {
+    "file": "piadina-romagnola.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Piadina.jpg/960px-Piadina.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Piadina.jpg"
+  },
+  {
+    "file": "focaccia-barese.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/FocacciaBarese.jpg/960px-FocacciaBarese.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:FocacciaBarese.jpg"
+  },
+  {
+    "file": "carciofi-alla-romana.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Carciofi_alla_Romana.jpg/960px-Carciofi_alla_Romana.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Carciofi_alla_Romana.jpg"
+  },
+  {
+    "file": "insalata-di-arance.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Orange_salad-01.jpg/960px-Orange_salad-01.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Orange_salad-01.jpg"
+  },
+  {
+    "file": "patate-al-forno.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Roasted_Potato_Wedges_with_Shallots_and_Rosemary_%285706897999%29.jpg/960px-Roasted_Potato_Wedges_with_Shallots_and_Rosemary_%285706897999%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Roasted_Potato_Wedges_with_Shallots_and_Rosemary_(5706897999).jpg"
+  }
+]

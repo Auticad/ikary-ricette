@@ -1,0 +1,105 @@
+server:
+  # Override: variabile d'ambiente SERVER_PORT.
+  port: ${SERVER_PORT:8082}
+  servlet:
+    session:
+      # Sessione di login: cookie JSESSIONID non leggibile da JavaScript, scade dopo 30 min di inattività.
+      timeout: 30m
+      cookie:
+        http-only: true
+        same-site: lax
+
+spring:
+  application:
+    name: ikary-multidb
+
+  config:
+    # Credenziali: NESSUN valore predefinito nel codice. Arrivano dal file .env sul PC
+    # (generato da scripts/genera-env.ps1, escluso da git) o da variabili d'ambiente.
+    # Con "mvnw spring-boot:run" da backend/ il .env della radice viene letto da qui;
+    # con Docker le variabili le passa docker compose (e hanno la precedenza).
+    import: "optional:file:.env[.properties],optional:file:../.env[.properties]"
+
+  datasource:
+    # PRIMO DATABASE (Principale) - MySQL, porta 3310 senza Docker (con Docker: servizio mysql_9).
+    # Contiene le tabelle dell'esercizio (customers, ingredients, recipes, ...).
+    # Database e utente si creano con docs/init-ikary-db.sql (radice del progetto).
+    # Con docker compose li crea il container MySQL (MYSQL_DATABASE / MYSQL_USER).
+    primary:
+      jdbc-url: jdbc:mysql://${DB_HOST:localhost}:${DB_PORT:3310}/${DB_NAME:ikary_db}?createDatabaseIfNotExist=true&useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=Europe/Rome
+      username: ${DB_USER:ikary}
+      password: ${DB_PASSWORD:}          # obbligatoria (.env)
+      hikari:
+        pool-name: HikariPool-Primary
+        maximum-pool-size: 10
+        # Attesa massima per una connessione: se il primario è giù il failover scatta dopo ~3 s
+        # (il valore predefinito di Hikari è 30 s).
+        connection-timeout: 3000
+
+    # SECONDO DATABASE (Secondario) - MySQL locale, porta 3306.
+    # Copia di RISERVA in sola lettura: se il primario non risponde, le GET sono servite da qui.
+    # Contiene le stesse tabelle del primario (create da Hibernate) e lo stesso catalogo (DataSeeder).
+    # Serve anche alla demo NoteService.
+    # Override per Docker (docker-compose.yml): DB2_HOST / DB2_PORT / DB2_NAME / DB2_USER / DB2_PASSWORD.
+    secondary:
+      jdbc-url: jdbc:mysql://${DB2_HOST:localhost}:${DB2_PORT:3306}/${DB2_NAME:altro_db}?createDatabaseIfNotExist=true&useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=Europe/Rome
+      username: ${DB2_USER:root}
+      password: ${DB2_PASSWORD:}         # obbligatoria (.env)
+      hikari:
+        pool-name: HikariPool-Secondary
+        maximum-pool-size: 5
+
+  jpa:
+    show-sql: false
+    open-in-view: false
+
+  ai:
+    openai:
+      # La chiave arriva SOLO da variabile d'ambiente (file .env, mai nel codice né su GitHub).
+      # Senza chiave l'app parte lo stesso: il chatbot risponde "non configurato".
+      api-key: ${OPENAI_API_KEY:non-configurata}
+      timeout: 30s
+      max-retries: 1
+      chat:
+        # GPT-6 Luna: il modello OpenAI più economico ($0,10 / 1M token in ingresso, $0,50 in uscita).
+        model: ${OPENAI_MODEL:gpt-6-luna}
+        # Con la Chat Completions API i tool funzionano solo senza ragionamento: reasoning_effort = none.
+        reasoning-effort: none
+        # Tetto alla lunghezza (e quindi al costo) di ogni risposta.
+        max-completion-tokens: 600
+
+# Impostazioni lette dalle classi di configurazione (una per database).
+# Valori ammessi per ddl-auto: none | validate | update | create | create-drop
+app:
+  check-connections: true
+  security:
+    # Account creati all'avvio da UserSeeder (solo se non esistono già).
+    # Password obbligatorie (8-72 caratteri), solo dal file .env: senza, l'avvio si ferma.
+    admin:
+      username: ${APP_ADMIN_USERNAME:admin}
+      password: ${APP_ADMIN_PASSWORD:}
+    user:
+      username: ${APP_USER_USERNAME:user}
+      password: ${APP_USER_PASSWORD:}
+  chat:
+    # Messaggio massimo dell'utente (caratteri).
+    max-message-length: 500
+    # Messaggi inviati al modello per utente al giorno, e in totale al giorno (protezione del budget).
+    max-messages-per-user-per-day: ${APP_CHAT_USER_DAILY:30}
+    max-messages-per-day: ${APP_CHAT_DAILY:300}
+    # Messaggi della conversazione ricordati dal modello (memoria a finestra).
+    memory-messages: 10
+  cors:
+    # Origini ammesse per chiamate da un'altra porta con cookie (separate da virgola). Vedi CorsConfig.
+    allowed-origins: ${APP_CORS_ORIGINS:http://localhost:5173,http://localhost:3000}
+  jpa:
+    primary:
+      # update: Hibernate crea/aggiorna le tabelle dalle entity (ok per didattica, non per produzione)
+      ddl-auto: update
+    secondary:
+      # update: crea nel secondario le tabelle della copia di riserva
+      ddl-auto: update
+  failover:
+    # Dopo un errore di connessione sul primario, per quanti ms le letture vanno direttamente
+    # alla riserva prima di riprovare il primario.
+    cooldown-ms: 10000
