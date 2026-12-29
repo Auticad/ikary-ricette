@@ -59,7 +59,7 @@ services:
       # Account iniziali (creati al primo avvio, poi non più modificati da qui)
       APP_ADMIN_PASSWORD: ${APP_ADMIN_PASSWORD:?manca nel file .env - esegui scripts/genera-env.ps1}
       APP_USER_PASSWORD: ${APP_USER_PASSWORD:?manca nel file .env - esegui scripts/genera-env.ps1}
-      # Chatbot: la chiave sta nel file .env (escluso da git). Facoltativa.
+      # Chatbot: la chiave arriva dalla variabile d'ambiente OPENAI_API_KEY del computer. Facoltativa.
       # Senza chiave l'app funziona lo stesso e il chatbot risponde "non configurato".
       OPENAI_API_KEY: ${OPENAI_API_KEY:-non-configurata}
       OPENAI_MODEL: ${OPENAI_MODEL:-gpt-6-luna}

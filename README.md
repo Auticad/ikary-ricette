@@ -433,8 +433,8 @@ Il chatbot è facoltativo. Per attivarlo con una spesa massima di circa 2 € al
    **Enforce a hard limit**.
 3. In **API Keys** crea la chiave e in **Monthly spend limit** imposta un *hard limit* di **2 USD**
    (circa 1,80 € con il cambio di fine 2026).
-4. Inserisci la chiave quando `genera-env.ps1` la chiede, oppure in seguito come `OPENAI_API_KEY` nel `.env`,
-   poi `docker compose up -d`.
+4. Salva la chiave nella variabile d'ambiente `OPENAI_API_KEY` del computer, non nel `.env`; poi, da un terminale nuovo,
+   `docker compose up -d`.
 
 Al raggiungimento del limite OpenAI risponde 429 (`api_key_spend_limit_exceeded`) e l'app mostra
 "Budget del chatbot esaurito". Stima: circa 0,001 $ a messaggio con GPT-6 Luna, cioè circa 2.000 messaggi

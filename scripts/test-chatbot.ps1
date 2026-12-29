@@ -68,7 +68,7 @@ Invoke-WebRequest "$BaseUrl/auth/me" -WebSession $session -UseBasicParsing | Out
 
 $status = Read-Json (Invoke-WebRequest "$BaseUrl/chat/status" -WebSession $session -UseBasicParsing)
 if (-not $status.enabled) {
-    Write-Host "Chatbot NON configurato: imposta OPENAI_API_KEY nel file .env e riavvia il backend." -ForegroundColor Red
+    Write-Host "Chatbot NON configurato: imposta la variabile d'ambiente OPENAI_API_KEY e riavvia il backend." -ForegroundColor Red
     exit 1
 }
 Write-Host ("Login come {0}. Messaggi rimasti oggi: {1}" -f $Username, $status.remainingToday)

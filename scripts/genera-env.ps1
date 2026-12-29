@@ -8,7 +8,7 @@
   Cosa fa:
     - genera 4 password di 24 caratteri (lettere e cifre, circa 140 bit di entropia ciascuna)
       con il generatore crittografico di .NET (RandomNumberGenerator), non con Get-Random;
-    - chiede la chiave OpenAI in modo nascosto (Invio per saltare: il chatbot resta disattivato);
+    - non chiede chiavi API: la chiave OpenAI si legge dalla variabile d'ambiente OPENAI_API_KEY;
     - scrive .env in UTF-8 senza BOM (formato richiesto da docker compose e Spring Boot);
     - limita i permessi del file al solo utente Windows corrente;
     - mostra una sola volta la password di admin per il primo accesso.
@@ -53,15 +53,6 @@ $dbPassword = New-Secret
 $adminPassword = New-Secret
 $userPassword = New-Secret
 
-$secureKey = Read-Host "Chiave OpenAI (sk-...). Invio per saltare" -AsSecureString
-$bstr = [Runtime.InteropServices.Marshal]::SecureStringToBSTR($secureKey)
-try { $openAiKey = [Runtime.InteropServices.Marshal]::PtrToStringBSTR($bstr).Trim() }
-finally { [Runtime.InteropServices.Marshal]::ZeroFreeBSTR($bstr) }
-if (-not $openAiKey) { $openAiKey = "non-configurata" }   # segnaposto: chatbot disattivato
-elseif (-not $openAiKey.StartsWith("sk-")) {
-    Write-Host "Attenzione: la chiave non inizia con 'sk-'. La salvo comunque, controllala." -ForegroundColor Yellow
-}
-
 $content = @"
 # File generato da scripts/genera-env.ps1 il $(Get-Date -Format "yyyy-MM-dd HH:mm").
 # SEGRETO: resta solo su questo PC, escluso da git. Non condividerlo e non incollarlo in chat.
@@ -69,7 +60,7 @@ MYSQL_ROOT_PASSWORD=$mysqlRoot
 DB_PASSWORD=$dbPassword
 APP_ADMIN_PASSWORD=$adminPassword
 APP_USER_PASSWORD=$userPassword
-OPENAI_API_KEY=$openAiKey
+# OPENAI_API_KEY=segnaposto-non-usare   (la chiave vera sta nella variabile d'ambiente di Windows)
 OPENAI_MODEL=gpt-6-luna
 APP_CHAT_USER_DAILY=30
 APP_CHAT_DAILY=300
@@ -88,7 +79,7 @@ Write-Host ""
 Write-Host "Creato $envFile" -ForegroundColor Green
 Write-Host "Primo accesso:  admin / $adminPassword"
 Write-Host "Account utente: user  / (vedi APP_USER_PASSWORD nel file .env)"
-if ($openAiKey -eq "non-configurata") { Write-Host "Chatbot disattivato: aggiungi OPENAI_API_KEY nel file .env quando hai la chiave." }
+if (-not [Environment]::GetEnvironmentVariable("OPENAI_API_KEY", "User")) { Write-Host "Chatbot disattivato: manca la variabile d'ambiente OPENAI_API_KEY." }
 Write-Host ""
 Write-Host "Prossimo passo:  docker compose up --build"
 Write-Host "Se avevi gia' avviato il progetto con le vecchie password: docker compose down -v  (poi up --build)."
